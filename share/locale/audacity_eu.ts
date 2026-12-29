@@ -15840,12 +15840,12 @@ Please download the latest version of ‘LAME for Audacity’.</source>
     <message>
         <location filename="../../au3/modules/import-export/mod-opus/ExportOpus.cpp" line="638"/>
         <source>Unable to create Opus encoder</source>
-        <translation type="unfinished"/>
+        <translation>Ezin da sortu Opus kodetzailea</translation>
     </message>
     <message>
         <location filename="../../au3/modules/import-export/mod-opus/ExportOpus.cpp" line="645"/>
         <source>Unable to set bitrate</source>
-        <translation type="unfinished"/>
+        <translation>Ezin da ezarri bit-tasa</translation>
     </message>
     <message>
         <location filename="../../au3/modules/import-export/mod-opus/ExportOpus.cpp" line="652"/>
@@ -15935,17 +15935,17 @@ Please download the latest version of ‘LAME for Audacity’.</source>
     <message>
         <location filename="../../au3/modules/import-export/mod-opus/ExportOpus.cpp" line="123"/>
         <source>Buffer overflow in OGG packet</source>
-        <translation type="unfinished"/>
+        <translation>Bufferra gainezka OGG paketean</translation>
     </message>
     <message>
         <location filename="../../au3/modules/import-export/mod-opus/ExportOpus.cpp" line="253"/>
         <source>Unable to write OGG page header</source>
-        <translation type="unfinished"/>
+        <translation>Ezin da idatzi OGG orriaren goiburua</translation>
     </message>
     <message>
         <location filename="../../au3/modules/import-export/mod-opus/ExportOpus.cpp" line="257"/>
         <source>Unable to write OGG page</source>
-        <translation type="unfinished"/>
+        <translation>Ezin da OGG orria idatzi</translation>
     </message>
     <message>
         <location filename="../../au3/modules/import-export/mod-opus/ImportOpus.cpp" line="22"/>
@@ -16129,7 +16129,7 @@ Libsndfile says “%2”</source>
     <message>
         <location filename="../../au3/modules/import-export/mod-wavpack/ExportWavPack.cpp" line="95"/>
         <source>Create Correction(.wvc) File</source>
-        <translation type="unfinished"/>
+        <translation>Sortu zuzenketa (.wvc) fitxategia</translation>
     </message>
     <message>
         <location filename="../../au3/modules/import-export/mod-wavpack/ImportWavPack.cpp" line="39"/>

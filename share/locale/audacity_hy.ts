@@ -62,7 +62,7 @@
     <message>
         <location filename="../../src/appshell/qml/Audacity/AppShell/appmenumodel.cpp" line="230"/>
         <source>Repeat %1</source>
-        <translation type="unfinished"/>
+        <translation>Կրկնել %1</translation>
     </message>
     <message>
         <location filename="../../src/appshell/qml/Audacity/AppShell/appmenumodel.cpp" line="301"/>
@@ -206,7 +206,7 @@
     <message>
         <location filename="../../src/appshell/qml/Audacity/AppShell/ProjectPage/ProjectPage.qml" line="434"/>
         <source>Macro manager</source>
-        <translation type="unfinished"/>
+        <translation>Մակրոների կառավարիչ</translation>
     </message>
     <message>
         <location filename="../../src/appshell/qml/Audacity/AppShell/ProjectPage/ProjectPage.qml" line="476"/>
@@ -347,7 +347,7 @@ This action will not delete any of your projects.</source>
     <message>
         <location filename="../../src/appshell/qml/Audacity/AppShell/GenericProgressDialog.qml" line="136"/>
         <source>Elapsed time: %1</source>
-        <translation type="unfinished"/>
+        <translation>Անցել է՝ %1</translation>
     </message>
 </context>
 <context>
@@ -472,7 +472,7 @@ This action will not delete any of your projects.</source>
     <message>
         <location filename="../../src/appshell/qml/Audacity/AppShell/appmenumodel.cpp" line="656"/>
         <source>Mix and render to new track</source>
-        <translation type="unfinished"/>
+        <translation>Միքս և ռենդերինգ նոր թրեքի համար</translation>
     </message>
 </context>
 <context>
@@ -535,7 +535,7 @@ This action will not delete any of your projects.</source>
     <message>
         <location filename="../../src/appshell/qml/Audacity/AppShell/appmenumodel.cpp" line="452"/>
         <source>&amp;Minimize</source>
-        <translation type="unfinished"/>
+        <translation>&amp;Փոքրացնել</translation>
     </message>
     <message>
         <location filename="../../src/appshell/qml/Audacity/AppShell/appmenumodel.cpp" line="453"/>
@@ -677,7 +677,7 @@ ArsenTech - https://github.com/ArsenTech՝ թարմացում և սպասարկ�
         <location filename="../../src/appshell/qml/Audacity/AppShell/AutoRecoveryDialog.qml" line="17"/>
         <location filename="../../src/appshell/qml/Audacity/AppShell/autorecoverymodel.cpp" line="168"/>
         <source>Automatic crash recovery</source>
-        <translation type="unfinished"/>
+        <translation>Ավտոմատ խափանման վերականգնում</translation>
     </message>
     <message>
         <location filename="../../src/appshell/qml/Audacity/AppShell/AutoRecoveryDialog.qml" line="62"/>
@@ -696,12 +696,12 @@ After recovery, save the projects to ensure changes are written to disk.</source
     <message>
         <location filename="../../src/appshell/qml/Audacity/AppShell/AutoRecoveryDialog.qml" line="109"/>
         <source>Not selected</source>
-        <translation type="unfinished"/>
+        <translation>Չի ընտրվել</translation>
     </message>
     <message>
         <location filename="../../src/appshell/qml/Audacity/AppShell/AutoRecoveryDialog.qml" line="157"/>
         <source>Quit Audacity</source>
-        <translation type="unfinished"/>
+        <translation>Դուրս գալ Audacity-ից</translation>
     </message>
     <message>
         <location filename="../../src/appshell/qml/Audacity/AppShell/AutoRecoveryDialog.qml" line="176"/>
@@ -711,12 +711,12 @@ After recovery, save the projects to ensure changes are written to disk.</source
     <message>
         <location filename="../../src/appshell/qml/Audacity/AppShell/AutoRecoveryDialog.qml" line="192"/>
         <source>Discard selected</source>
-        <translation type="unfinished"/>
+        <translation>Չեղարկել ընտրությունը</translation>
     </message>
     <message>
         <location filename="../../src/appshell/qml/Audacity/AppShell/AutoRecoveryDialog.qml" line="209"/>
         <source>Recover selected</source>
-        <translation type="unfinished"/>
+        <translation>Վերականգնել ընտրությունը</translation>
     </message>
     <message>
         <location filename="../../src/appshell/qml/Audacity/AppShell/autorecoverymodel.cpp" line="30"/>
@@ -733,12 +733,12 @@ After recovery, save the projects to ensure changes are written to disk.</source
     <message>
         <location filename="../../src/appshell/qml/Audacity/AppShell/autorecoverymodel.cpp" line="164"/>
         <source>Are you sure you want to discard the selected projects?</source>
-        <translation type="unfinished"/>
+        <translation>Համոզվա՞ծ եք, որ ցանկանում եք հեռացնել ընտրված նախագծերը։</translation>
     </message>
     <message>
         <location filename="../../src/appshell/qml/Audacity/AppShell/autorecoverymodel.cpp" line="165"/>
         <source>Choosing “Yes” permanently deletes the selected projects immediately.</source>
-        <translation type="unfinished"/>
+        <translation>«Այո» ընտրելով՝ ընտրված պրոյեկտները ընդմիշտ կջնջվեն անմիջապես։</translation>
     </message>
 </context>
 <context>
@@ -778,7 +778,7 @@ After recovery, save the projects to ensure changes are written to disk.</source
         <location filename="../../src/appshell/qml/Audacity/AppShell/FirstLaunchSetup/AppUpdatesAndUsageInfoPage.qml" line="36"/>
         <source>Preferences &gt; General</source>
         <extracomment>Link to the General page in Preferences in the Getting Started dialog.</extracomment>
-        <translation type="unfinished"/>
+        <translation>Կարգավորումներ &gt; Հիմնական</translation>
     </message>
     <message>
         <location filename="../../src/appshell/qml/Audacity/AppShell/FirstLaunchSetup/AppUpdatesAndUsageInfoPage.qml" line="40"/>
@@ -808,7 +808,7 @@ After recovery, save the projects to ensure changes are written to disk.</source
         <location filename="../../src/appshell/qml/Audacity/AppShell/FirstLaunchSetup/AppUpdatesAndUsageInfoPage.qml" line="57"/>
         <source>Don’t turn on</source>
         <extracomment>This button completes setup without sharing anonymous usage information in the Getting Started dialog.</extracomment>
-        <translation type="unfinished"/>
+        <translation>Չմիացնել</translation>
     </message>
     <message>
         <location filename="../../src/appshell/qml/Audacity/AppShell/FirstLaunchSetup/AppUpdatesAndUsageInfoPage.qml" line="90"/>
@@ -1059,7 +1059,7 @@ After recovery, save the projects to ensure changes are written to disk.</source
         <location filename="../../src/appshell/qml/Audacity/AppShell/FirstLaunchSetup/firstlaunchsetupmodel.cpp" line="148"/>
         <source>Turn on</source>
         <extracomment>This button enables sharing of anonymous usage information and completes setup.</extracomment>
-        <translation type="unfinished"/>
+        <translation>Միացնել</translation>
     </message>
     <message>
         <location filename="../../src/appshell/qml/Audacity/AppShell/FirstLaunchSetup/firstlaunchsetupmodel.cpp" line="153"/>
@@ -1645,7 +1645,7 @@ After recovery, save the projects to ensure changes are written to disk.</source
         <location filename="../../src/appshell/qml/Audacity/AppShell/shared/UsageInfoDescription.qml" line="16"/>
         <source>To help us understand how often people use Audacity, we generate a random ID (UUID) for each installation. This UUID does not contain any personally identifiable information. If you’ve enabled this in an earlier version of Audacity, we’ll use the same ID instead of creating a new one. Want to know more? Check out our &lt;a href=&quot;%1&quot;&gt;privacy policy&lt;/a&gt;.</source>
         <extracomment>UUID means universally unique identifier. %1 is the privacy policy URL. Keep the HTML link around the translated link text.</extracomment>
-        <translation type="unfinished"/>
+        <translation>Որպեսզի հասկանանք, թե որքան հաճախ են մարդիկ օգտագործում Audacity-ն, ծրագրի յուրաքանչյուր տեղադրման համար մենք ստեղծում ենք պատահական ID (UUID): Այս UUID-ն չի պարունակում անձը նույնականացնելու հնարավորություն տվող որևէ տեղեկություն: Եթե դուք ակտիվացրել եք այս գործառույթը Audacity-ի ավելի վաղ տարբերակում, մենք կօգտագործենք նույն նույնացուցիչը՝ նորը ստեղծելու փոխարեն: Ցանկանո՞ւմ եք ավելին իմանալ: Ծանոթացեք մեր &lt;a href=&quot;%1&quot;&gt;գաղտնիության քաղաքականությանը&lt;/a&gt;:</translation>
     </message>
 </context>
 <context>
@@ -1741,7 +1741,7 @@ After recovery, save the projects to ensure changes are written to disk.</source
     <message>
         <location filename="../../src/uicomponents/qml/Audacity/UiComponents/components/PlaybackSpeed.qml" line="70"/>
         <source>Playback speed options</source>
-        <translation type="unfinished"/>
+        <translation>Նվագարկման արագության կարգավորում</translation>
     </message>
     <message>
         <location filename="../../src/uicomponents/qml/Audacity/UiComponents/components/PlaybackSpeed.qml" line="78"/>
@@ -1752,17 +1752,17 @@ After recovery, save the projects to ensure changes are written to disk.</source
         <location filename="../../src/uicomponents/qml/Audacity/UiComponents/components/PlaybackSpeed.qml" line="152"/>
         <location filename="../../src/uicomponents/qml/Audacity/UiComponents/components/PlaybackSpeed.qml" line="257"/>
         <source>Playback speed</source>
-        <translation type="unfinished"/>
+        <translation>Նվագարկման արագություն</translation>
     </message>
     <message>
         <location filename="../../src/uicomponents/qml/Audacity/UiComponents/components/PlaybackSpeed.qml" line="185"/>
         <source>Increase playback speed</source>
-        <translation type="unfinished"/>
+        <translation>Բարձրացնել նվագարկման արագութ․</translation>
     </message>
     <message>
         <location filename="../../src/uicomponents/qml/Audacity/UiComponents/components/PlaybackSpeed.qml" line="204"/>
         <source>Decrease playback speed</source>
-        <translation type="unfinished"/>
+        <translation>Նվազեցնել նվագարկման արագութ․</translation>
     </message>
 </context>
 <context>
@@ -3091,7 +3091,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/project/internal/projectactionscontroller.cpp" line="1461"/>
         <source>Cancel upload</source>
         <extracomment>Label of the button that cancels an upload to audio.com</extracomment>
-        <translation type="unfinished"/>
+        <translation>Չեղարկել վերբեռնումը</translation>
     </message>
     <message>
         <location filename="../../src/project/internal/projectactionscontroller.cpp" line="728"/>
@@ -3099,7 +3099,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/project/internal/projectactionscontroller.cpp" line="1468"/>
         <source>Upload cancelled</source>
         <extracomment>Notification shown after the user cancelled an upload to audio.com</extracomment>
-        <translation type="unfinished"/>
+        <translation>Վերբեռնումը չեղարկվեց</translation>
     </message>
     <message>
         <location filename="../../src/project/internal/projectactionscontroller.cpp" line="1400"/>
@@ -3302,13 +3302,13 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/appshell/internal/appshellcommandsregister.cpp" line="53"/>
         <source>Minimize window</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Փոքրացնել պատուհանը</translation>
     </message>
     <message>
         <location filename="../../src/appshell/internal/appshellcommandsregister.cpp" line="63"/>
         <source>Zoom window</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Պատուհանի մասշտաբ</translation>
     </message>
     <message>
         <location filename="../../src/appshell/internal/appshellcommandsregister.cpp" line="73"/>
@@ -3362,7 +3362,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/appshell/internal/appshellcommandsregister.cpp" line="153"/>
         <source>Editing</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Խմբագրում</translation>
     </message>
     <message>
         <location filename="../../src/appshell/internal/appshellcommandsregister.cpp" line="163"/>
@@ -3393,7 +3393,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/appshell/internal/appshellcommandsregister.cpp" line="213"/>
         <source>&amp;Macro manager</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>&amp;Մակրոների կառավարիչ</translation>
     </message>
     <message>
         <location filename="../../src/appshell/internal/appshellcommandsregister.cpp" line="223"/>
@@ -3448,7 +3448,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/au3cloud/internal/cloudcommandsregister.cpp" line="18"/>
         <source>Show audio.com tour</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ցուցադրել audio.com-ի ուղեցույցը</translation>
     </message>
     <message>
         <location filename="../../src/au3cloud/internal/cloudcommandsregister.cpp" line="28"/>
@@ -3466,13 +3466,13 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/au3cloud/internal/cloudcommandsregister.cpp" line="52"/>
         <source>View profile on audio.com</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Դիտել պրոֆիլը audio.com-ում</translation>
     </message>
     <message>
         <location filename="../../src/au3cloud/internal/cloudcommandsregister.cpp" line="62"/>
         <source>Open audacity URL</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Բացված Audacity-ի URL-ը</translation>
     </message>
     <message>
         <location filename="../../src/project/internal/projectcommandsregister.cpp" line="21"/>
@@ -3509,7 +3509,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/project/internal/projectcommandsregister.cpp" line="83"/>
         <source>Import startup media</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ներմուծել գործարկման կրիչը</translation>
     </message>
     <message>
         <location filename="../../src/project/internal/projectcommandsregister.cpp" line="96"/>
@@ -3587,7 +3587,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/project/internal/projectcommandsregister.cpp" line="232"/>
         <source>Custom channel mapping</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ալիքների հատուկ քարտեզագրում</translation>
     </message>
     <message>
         <location filename="../../src/projectscene/internal/projectscenecommandsregister.cpp" line="21"/>
@@ -3659,7 +3659,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/projectscene/internal/projectscenecommandsregister.cpp" line="136"/>
         <source>Edit fades</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Փոխել ֆեյդները</translation>
     </message>
     <message>
         <location filename="../../src/projectscene/internal/projectscenecommandsregister.cpp" line="146"/>
@@ -3731,13 +3731,13 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/projectscene/internal/projectscenecommandsregister.cpp" line="260"/>
         <source>Collapse tracks</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ծալել թրեքները</translation>
     </message>
     <message>
         <location filename="../../src/projectscene/internal/projectscenecommandsregister.cpp" line="272"/>
         <source>Expand tracks</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ընդարձակել թրեքները</translation>
     </message>
     <message>
         <location filename="../../src/projectscene/internal/projectscenecommandsregister.cpp" line="284"/>
@@ -3749,31 +3749,31 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/projectscene/internal/projectscenecommandsregister.cpp" line="294"/>
         <source>Expand collapsed tracks</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ընդարձակել ծալված թրեքները</translation>
     </message>
     <message>
         <location filename="../../src/projectscene/internal/projectscenecommandsregister.cpp" line="304"/>
         <source>Fit tracks to height</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Հարմարեցնել թրեքները բարձրությանը</translation>
     </message>
     <message>
         <location filename="../../src/projectscene/internal/projectscenecommandsregister.cpp" line="316"/>
         <source>Fit all tracks to height</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Հարմարեցնել բոլոր թրեքները բարձրությանը</translation>
     </message>
     <message>
         <location filename="../../src/projectscene/internal/projectscenecommandsregister.cpp" line="326"/>
         <source>Reset track height</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Վերակայել թրեքի բարձրությունը</translation>
     </message>
     <message>
         <location filename="../../src/projectscene/internal/projectscenecommandsregister.cpp" line="338"/>
         <source>Reset all track heights</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Վերակայել բոլոր թրեքների բարձրությունը</translation>
     </message>
     <message>
         <location filename="../../src/projectscene/internal/projectscenecommandsregister.cpp" line="348"/>
@@ -3971,7 +3971,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/playback/internal/playbackcommandsregister.cpp" line="61"/>
         <source>Play tracks</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Նվագել թրեքները</translation>
     </message>
     <message>
         <location filename="../../src/playback/internal/playbackcommandsregister.cpp" line="71"/>
@@ -4003,7 +4003,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/playback/internal/playbackcommandsregister.cpp" line="112"/>
         <source>Seek</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Փնտրել</translation>
     </message>
     <message>
         <location filename="../../src/playback/internal/playbackcommandsregister.cpp" line="128"/>
@@ -4159,13 +4159,13 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/playback/internal/playbackcommandsregister.cpp" line="396"/>
         <source>Increase playback speed</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Բարձրացնել նվագարկման արագութ․</translation>
     </message>
     <message>
         <location filename="../../src/playback/internal/playbackcommandsregister.cpp" line="406"/>
         <source>Decrease playback speed</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Նվազեցնել նվագարկման արագութ․</translation>
     </message>
     <message>
         <location filename="../../src/playback/internal/playbackcommandsregister.cpp" line="416"/>
@@ -4231,7 +4231,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/record/internal/recordcommandsregister.cpp" line="113"/>
         <source>Timed recording</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ժամային ձայնագրություն</translation>
     </message>
     <message>
         <location filename="../../src/record/internal/recordcommandsregister.cpp" line="123"/>
@@ -4279,31 +4279,31 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/trackedit/internal/trackeditcommandsregister.cpp" line="81"/>
         <source>Cut clip</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Կտրել հոլովակը</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/trackeditcommandsregister.cpp" line="94"/>
         <source>Copy clip</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Պատճենել հոլովակը</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/trackeditcommandsregister.cpp" line="107"/>
         <source>Delete clip</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ջնջել հոլովակը</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/trackeditcommandsregister.cpp" line="120"/>
         <source>Split cut clip</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Հոլովակի առանձնացում և կտրում</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/trackeditcommandsregister.cpp" line="133"/>
         <source>Split delete clip</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Հոլովակի առանձնացում և ջնջում</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/trackeditcommandsregister.cpp" line="146"/>
@@ -4333,7 +4333,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/trackedit/internal/trackeditcommandsregister.cpp" line="195"/>
         <source>Split tracks at</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Առանձնացնել թրեքը</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/trackeditcommandsregister.cpp" line="208"/>
@@ -4406,7 +4406,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/trackedit/internal/trackeditcommandsregister.cpp" line="318"/>
         <source>Mix stereo down to mono</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ստերեոն միքսավորել մոնոյի</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/trackeditcommandsregister.cpp" line="328"/>
@@ -4430,7 +4430,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/trackedit/internal/trackeditcommandsregister.cpp" line="358"/>
         <source>Mix and render</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Միքս և ռենդեր</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/trackeditcommandsregister.cpp" line="371"/>
@@ -4448,13 +4448,13 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/trackedit/internal/trackeditcommandsregister.cpp" line="391"/>
         <source>Group</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Խմբավորել</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/trackeditcommandsregister.cpp" line="401"/>
         <source>Ungroup</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Խմբից հանել</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/trackeditcommandsregister.cpp" line="411"/>
@@ -4508,13 +4508,13 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/trackedit/internal/trackeditcommandsregister.cpp" line="491"/>
         <source>Set selection</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Սահմանել ընտրությունը</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/trackeditcommandsregister.cpp" line="510"/>
         <source>Select track</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ընտրել թրեքը</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/trackeditcommandsregister.cpp" line="532"/>
@@ -4682,7 +4682,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/trackedit/internal/trackeditcommandsregister.cpp" line="890"/>
         <source>Split track</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Առանձնացնել թրեքը</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/trackeditcommandsregister.cpp" line="902"/>
@@ -4856,85 +4856,85 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/effects/effects_base/internal/effectscommandsregister.cpp" line="171"/>
         <source>Apply %1</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short. %1 is the effect name</extracomment>
-        <translation type="unfinished"/>
+        <translation>Կիրառել %1</translation>
     </message>
     <message>
         <location filename="../../src/effects/effects_base/internal/effectscommandsregister.cpp" line="182"/>
         <source>Configure %1</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short. %1 is the effect name</extracomment>
-        <translation type="unfinished"/>
+        <translation>Կարգավորել %1</translation>
     </message>
     <message>
         <location filename="../../src/importexport/export/exportcommands.h" line="424"/>
         <source>Export as WAV with settings</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Արտածել որպես WAV կարգավորումներով</translation>
     </message>
     <message>
         <location filename="../../src/importexport/export/exportcommands.h" line="468"/>
         <source>Export as MP3 with settings</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Արտածել որպես MP3 կարգավորումներով</translation>
     </message>
     <message>
         <location filename="../../src/importexport/export/exportcommands.h" line="513"/>
         <source>Export as FLAC with settings</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Արտածել որպես FLAC կարգավորումներով</translation>
     </message>
     <message>
         <location filename="../../src/importexport/export/exportcommands.h" line="563"/>
         <source>Export as OGG with settings</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Արտածել որպես OGG կարգավորումներով</translation>
     </message>
     <message>
         <location filename="../../src/playback/playbackcommands.h" line="76"/>
         <source>Play from start</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Նվագել սկզբից</translation>
     </message>
     <message>
         <location filename="../../src/playback/playbackcommands.h" line="84"/>
         <source>Set volume</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Սահմանել ձայն․ մակարդակը</translation>
     </message>
     <message>
         <location filename="../../src/playback/playbackcommands.h" line="103"/>
         <source>Set pan</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Սահմանել տեղաշարժ</translation>
     </message>
     <message>
         <location filename="../../src/playback/playbackcommands.h" line="122"/>
         <source>Pan left</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ձախ տեղաշարժ</translation>
     </message>
     <message>
         <location filename="../../src/playback/playbackcommands.h" line="132"/>
         <source>Pan center</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Կենտրոն․ տեղաշարժ</translation>
     </message>
     <message>
         <location filename="../../src/playback/playbackcommands.h" line="142"/>
         <source>Pan right</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Աջ տեղաշարժ</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/trackeditcommands.h" line="218"/>
         <source>Select time</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ընտրել ժամը</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/trackeditcommands.h" line="246"/>
         <source>Select tracks</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ընտրել թրեքները</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/trackeditcommands.h" line="276"/>
@@ -4946,13 +4946,13 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/trackedit/trackeditcommands.h" line="321"/>
         <source>Select next clip</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ընտրել հաջորդ հոլովակը</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/trackeditcommands.h" line="330"/>
         <source>Select previous clip</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ընտրել նախորդ հոլովակը</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/trackeditcommands.h" line="339"/>
@@ -4970,13 +4970,13 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/trackedit/trackeditcommands.h" line="357"/>
         <source>Rename tracks</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Վերանվանել թրեքները</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/trackeditcommands.h" line="375"/>
         <source>Rename labels</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Վերանվանել լեյբլները</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/trackeditcommands.h" line="393"/>
@@ -4994,13 +4994,13 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/project/projectcommands.h" line="53"/>
         <source>Open file</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Բացել ֆայլը</translation>
     </message>
     <message>
         <location filename="../../src/project/projectcommands.h" line="71"/>
         <source>Import file</source>
         <extracomment>Command title: shown as a menu item or a button label; keep it short</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ներմուծել ֆայլը</translation>
     </message>
 </context>
 <context>
@@ -5027,7 +5027,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/appshell/internal/appshellcommandsregister.cpp" line="55"/>
         <source>Minimize the window</source>
         <extracomment>Command description: shown as a tooltip; can be a full sentence</extracomment>
-        <translation type="unfinished"/>
+        <translation>Փոքրացնել պատուհանը</translation>
     </message>
     <message>
         <location filename="../../src/appshell/internal/appshellcommandsregister.cpp" line="65"/>
@@ -5045,7 +5045,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/appshell/internal/appshellcommandsregister.cpp" line="85"/>
         <source>About Qt</source>
         <extracomment>Command description: shown as a tooltip; can be a full sentence</extracomment>
-        <translation type="unfinished"/>
+        <translation>Qt-ի մասին</translation>
     </message>
     <message>
         <location filename="../../src/appshell/internal/appshellcommandsregister.cpp" line="95"/>
@@ -5057,13 +5057,13 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/appshell/internal/appshellcommandsregister.cpp" line="105"/>
         <source>Ask for help</source>
         <extracomment>Command description: shown as a tooltip; can be a full sentence</extracomment>
-        <translation type="unfinished"/>
+        <translation>Օգնություն խնդրել</translation>
     </message>
     <message>
         <location filename="../../src/appshell/internal/appshellcommandsregister.cpp" line="115"/>
         <source>Open preferences</source>
         <extracomment>Command description: the name of the command outside menus, for example on the shortcuts page and in the macro editor. Also shown as a tooltip. Keep it short.</extracomment>
-        <translation type="unfinished"/>
+        <translation>Բացել կարգավորումները</translation>
     </message>
     <message>
         <location filename="../../src/appshell/internal/appshellcommandsregister.cpp" line="125"/>
@@ -5117,7 +5117,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/appshell/internal/appshellcommandsregister.cpp" line="215"/>
         <source>Show/hide macro manager</source>
         <extracomment>Command description: shown as a tooltip; can be a full sentence</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ցուցադրել/թաքցնել մակրոյի կառավարիչը</translation>
     </message>
     <message>
         <location filename="../../src/appshell/internal/appshellcommandsregister.cpp" line="225"/>
@@ -5237,7 +5237,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/au3cloud/internal/cloudcommandsregister.cpp" line="20"/>
         <source>Open the audio.com tour page, signing in first if needed</source>
         <extracomment>Command description: shown as a tooltip; can be a full sentence</extracomment>
-        <translation type="unfinished"/>
+        <translation>Բացեք audio.com-ի ներկայացման էջը՝ անհրաժեշտության դեպքում նախապես մուտք գործելով։</translation>
     </message>
     <message>
         <location filename="../../src/au3cloud/internal/cloudcommandsregister.cpp" line="30"/>
@@ -5255,19 +5255,19 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/au3cloud/internal/cloudcommandsregister.cpp" line="54"/>
         <source>Open the signed in user’s audio.com profile page</source>
         <extracomment>Command description: shown as a tooltip; can be a full sentence</extracomment>
-        <translation type="unfinished"/>
+        <translation>Բացեք մուտք գործած օգտատիրոջ audio.com պրոֆիլի էջը</translation>
     </message>
     <message>
         <location filename="../../src/au3cloud/internal/cloudcommandsregister.cpp" line="64"/>
         <source>Handle an audacity:// URL</source>
         <extracomment>Command description: shown as a tooltip; can be a full sentence</extracomment>
-        <translation type="unfinished"/>
+        <translation>Կառավարել audacity:// URL-ը</translation>
     </message>
     <message>
         <location filename="../../src/project/internal/projectcommandsregister.cpp" line="48"/>
         <source>Open cloud project</source>
         <extracomment>Command description: shown as a tooltip; can be a full sentence</extracomment>
-        <translation type="unfinished"/>
+        <translation>Բացել ամպային նախագիծը</translation>
     </message>
     <message>
         <location filename="../../src/project/internal/projectcommandsregister.cpp" line="61"/>
@@ -5279,7 +5279,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/project/internal/projectcommandsregister.cpp" line="85"/>
         <source>Import media files into a new project</source>
         <extracomment>Command description: shown as a tooltip; can be a full sentence</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ներմուծեք մեդիա ֆայլերը նոր նախագիծ</translation>
     </message>
     <message>
         <location filename="../../src/project/internal/projectcommandsregister.cpp" line="98"/>
@@ -5297,25 +5297,25 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/project/internal/projectcommandsregister.cpp" line="33"/>
         <source>Open project or file</source>
         <extracomment>Command description: the name of the command outside menus, for example on the shortcuts page and in the macro editor. Also shown as a tooltip. Keep it short.</extracomment>
-        <translation type="unfinished"/>
+        <translation>Բացել նախագիծը կամ ֆայլը</translation>
     </message>
     <message>
         <location filename="../../src/project/internal/projectcommandsregister.cpp" line="71"/>
         <source>Import files</source>
         <extracomment>Command description: the name of the command outside menus, for example on the shortcuts page and in the macro editor. Also shown as a tooltip. Keep it short.</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ներմուծել ֆայլեր</translation>
     </message>
     <message>
         <location filename="../../src/project/internal/projectcommandsregister.cpp" line="108"/>
         <source>Save project as</source>
         <extracomment>Command description: the name of the command outside menus, for example on the shortcuts page and in the macro editor. Also shown as a tooltip. Keep it short.</extracomment>
-        <translation type="unfinished"/>
+        <translation>Պահպանել պրոյեկտը որպես</translation>
     </message>
     <message>
         <location filename="../../src/project/internal/projectcommandsregister.cpp" line="118"/>
         <source>Save project to cloud</source>
         <extracomment>Command description: the name of the command outside menus, for example on the shortcuts page and in the macro editor. Also shown as a tooltip. Keep it short.</extracomment>
-        <translation type="unfinished"/>
+        <translation>Պահպանել պրոյեկտը ամպում</translation>
     </message>
     <message>
         <location filename="../../src/project/internal/projectcommandsregister.cpp" line="128"/>
@@ -5375,7 +5375,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/project/internal/projectcommandsregister.cpp" line="224"/>
         <source>Open the custom FFmpeg export options</source>
         <extracomment>Command description: shown as a tooltip; can be a full sentence</extracomment>
-        <translation type="unfinished"/>
+        <translation>Բացեք FFmpeg-ի արտածման ընտրանքները</translation>
     </message>
     <message>
         <location filename="../../src/project/internal/projectcommandsregister.cpp" line="234"/>
@@ -5531,7 +5531,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/projectscene/internal/projectscenecommandsregister.cpp" line="340"/>
         <source>Reset all track heights</source>
         <extracomment>Command description: the name of the command outside menus, for example on the shortcuts page and in the macro editor. Also shown as a tooltip. Keep it short.</extracomment>
-        <translation type="unfinished"/>
+        <translation>Վերակայել բոլոր թրեքների բարձրությունը</translation>
     </message>
     <message>
         <location filename="../../src/projectscene/internal/projectscenecommandsregister.cpp" line="350"/>
@@ -5765,7 +5765,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/playback/internal/playbackcommandsregister.cpp" line="63"/>
         <source>Play the given tracks</source>
         <extracomment>Command description: shown as a tooltip; can be a full sentence</extracomment>
-        <translation type="unfinished"/>
+        <translation>Նվագել նշված թրեքները</translation>
     </message>
     <message>
         <location filename="../../src/playback/internal/playbackcommandsregister.cpp" line="83"/>
@@ -5975,7 +5975,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/playback/internal/playbackcommandsregister.cpp" line="438"/>
         <source>Set playback speed</source>
         <extracomment>Command description: shown as a tooltip; can be a full sentence</extracomment>
-        <translation type="unfinished"/>
+        <translation>Սահմանել նվագարկման արագությունը</translation>
     </message>
     <message>
         <location filename="../../src/playback/internal/playbackcommandsregister.cpp" line="448"/>
@@ -5999,7 +5999,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/record/internal/recordcommandsregister.cpp" line="55"/>
         <source>Pause recording</source>
         <extracomment>Command description: the name of the command outside menus, for example on the shortcuts page and in the macro editor. Also shown as a tooltip. Keep it short.</extracomment>
-        <translation type="unfinished"/>
+        <translation>Դադարեցնել ձայնագրությունը</translation>
     </message>
     <message>
         <location filename="../../src/record/internal/recordcommandsregister.cpp" line="65"/>
@@ -6569,7 +6569,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/effects/effects_base/internal/effectscommandsregister.cpp" line="56"/>
         <source>Apply preset</source>
         <extracomment>Command description: shown as a tooltip; can be a full sentence</extracomment>
-        <translation type="unfinished"/>
+        <translation>Կիրառել նախադրվածը</translation>
     </message>
     <message>
         <location filename="../../src/effects/effects_base/internal/effectscommandsregister.cpp" line="69"/>
@@ -6581,7 +6581,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/effects/effects_base/internal/effectscommandsregister.cpp" line="82"/>
         <source>Save preset as</source>
         <extracomment>Command description: shown as a tooltip; can be a full sentence</extracomment>
-        <translation type="unfinished"/>
+        <translation>Պահպանել նախադրվ. որպես</translation>
     </message>
     <message>
         <location filename="../../src/effects/effects_base/internal/effectscommandsregister.cpp" line="94"/>
@@ -6605,7 +6605,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/effects/effects_base/internal/effectscommandsregister.cpp" line="173"/>
         <source>Apply %1 with the given parameters</source>
         <extracomment>Command description: shown as a tooltip; can be a full sentence. %1 is the effect name</extracomment>
-        <translation type="unfinished"/>
+        <translation>Կիրառել %1-ը նշված պարամետրերով</translation>
     </message>
     <message>
         <location filename="../../src/effects/effects_base/internal/effectscommandsregister.cpp" line="184"/>
@@ -6617,25 +6617,25 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/importexport/export/exportcommands.h" line="426"/>
         <source>Export the project audio as a WAV file</source>
         <extracomment>Command description: shown as a tooltip; can be a full sentence</extracomment>
-        <translation type="unfinished"/>
+        <translation>Արտածել նախագծի աուդիոն որպես WAV ֆայլ</translation>
     </message>
     <message>
         <location filename="../../src/importexport/export/exportcommands.h" line="470"/>
         <source>Export the project audio as an MP3 file</source>
         <extracomment>Command description: shown as a tooltip; can be a full sentence</extracomment>
-        <translation type="unfinished"/>
+        <translation>Արտածել նախագծի աուդիոն որպես MP3 ֆայլ</translation>
     </message>
     <message>
         <location filename="../../src/importexport/export/exportcommands.h" line="515"/>
         <source>Export the project audio as a FLAC file</source>
         <extracomment>Command description: shown as a tooltip; can be a full sentence</extracomment>
-        <translation type="unfinished"/>
+        <translation>Արտածել նախագծի աուդիոն որպես FLAC ֆայլ</translation>
     </message>
     <message>
         <location filename="../../src/importexport/export/exportcommands.h" line="565"/>
         <source>Export the project audio as an Ogg Vorbis file</source>
         <extracomment>Command description: shown as a tooltip; can be a full sentence</extracomment>
-        <translation type="unfinished"/>
+        <translation>Արտածել նախագծի աուդիոն որպես Ogg Vorbis ֆայլ</translation>
     </message>
     <message>
         <location filename="../../src/playback/playbackcommands.h" line="78"/>
@@ -6695,13 +6695,13 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/trackedit/trackeditcommands.h" line="323"/>
         <source>Select next clip</source>
         <extracomment>Command description: the name of the command outside menus, for example on the shortcuts page and in the macro editor. Also shown as a tooltip. Keep it short.</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ընտրել հաջորդ հոլովակը</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/trackeditcommands.h" line="332"/>
         <source>Select previous clip</source>
         <extracomment>Command description: the name of the command outside menus, for example on the shortcuts page and in the macro editor. Also shown as a tooltip. Keep it short.</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ընտրել նախորդ հոլովակը</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/trackeditcommands.h" line="341"/>
@@ -6719,13 +6719,13 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/trackedit/trackeditcommands.h" line="359"/>
         <source>Rename selected tracks</source>
         <extracomment>Command description: the name of the command outside menus, for example on the shortcuts page and in the macro editor. Also shown as a tooltip. Keep it short.</extracomment>
-        <translation type="unfinished"/>
+        <translation>Վերանվանել ընտրված թրեքերը</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/trackeditcommands.h" line="377"/>
         <source>Rename selected labels</source>
         <extracomment>Command description: the name of the command outside menus, for example on the shortcuts page and in the macro editor. Also shown as a tooltip. Keep it short.</extracomment>
-        <translation type="unfinished"/>
+        <translation>Վերանվանել ընտրված լեյբլները</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/trackeditcommands.h" line="395"/>
@@ -6743,13 +6743,13 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/project/projectcommands.h" line="55"/>
         <source>Open a project or media file</source>
         <extracomment>Command description: shown as a tooltip; can be a full sentence</extracomment>
-        <translation type="unfinished"/>
+        <translation>Բացել նախագիծը կամ մեդիա ֆայլը</translation>
     </message>
     <message>
         <location filename="../../src/project/projectcommands.h" line="73"/>
         <source>Import a media file</source>
         <extracomment>Command description: shown as a tooltip; can be a full sentence</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ներմուծել մեդիա ֆայլը</translation>
     </message>
     <message>
         <location filename="../../src/spectrogram/internal/spectrogramcommandsregister.cpp" line="25"/>
@@ -6813,7 +6813,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/importexport/export/exportcommands.h" line="528"/>
         <source>Bit depth</source>
         <extracomment>Command param label: shown next to the field in the command params dialog</extracomment>
-        <translation type="unfinished"/>
+        <translation>Բիթային խորություն</translation>
     </message>
     <message>
         <location filename="../../src/importexport/export/exportcommands.h" line="533"/>
@@ -6826,21 +6826,21 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/trackedit/trackeditcommands.h" line="291"/>
         <source>Start (seconds)</source>
         <extracomment>Command param label: shown next to the field in the command params dialog</extracomment>
-        <translation type="unfinished"/>
+        <translation>Սկիզբ (վայրկյան)</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/trackeditcommands.h" line="234"/>
         <location filename="../../src/trackedit/trackeditcommands.h" line="295"/>
         <source>End (seconds)</source>
         <extracomment>Command param label: shown next to the field in the command params dialog</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ավարտ (վայրկյան)</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/trackeditcommands.h" line="238"/>
         <location filename="../../src/trackedit/trackeditcommands.h" line="299"/>
         <source>Relative to</source>
         <extracomment>Command param label: shown next to the field in the command params dialog</extracomment>
-        <translation type="unfinished"/>
+        <translation>Հարաբերական</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/trackeditcommands.h" line="258"/>
@@ -6854,14 +6854,14 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/trackedit/trackeditcommands.h" line="308"/>
         <source>Track count</source>
         <extracomment>Command param label: shown next to the field in the command params dialog</extracomment>
-        <translation type="unfinished"/>
+        <translation>Թրեքի քանակ</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/trackeditcommands.h" line="268"/>
         <location filename="../../src/trackedit/trackeditcommands.h" line="313"/>
         <source>Mode</source>
         <extracomment>Command param label: shown next to the field in the command params dialog</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ռեժիմ</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/trackeditcommands.h" line="367"/>
@@ -6874,7 +6874,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/trackedit/trackeditcommands.h" line="403"/>
         <source>Text</source>
         <extracomment>Command param label: shown next to the field in the command params dialog</extracomment>
-        <translation type="unfinished"/>
+        <translation>Տեքստ</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/trackeditcommandsregister.cpp" line="497"/>
@@ -6893,7 +6893,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/trackedit/internal/trackeditcommandsregister.cpp" line="607"/>
         <source>Sample rate in Hz</source>
         <extracomment>Command parameter label: shown in the command parameters dialog and in the macro step summary</extracomment>
-        <translation type="unfinished"/>
+        <translation>Նմուշ․ հաճախականութ․ Հց-ով</translation>
     </message>
     <message>
         <location filename="../../src/playback/internal/playbackcommandsregister.cpp" line="118"/>
@@ -6905,7 +6905,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/playback/playbackcommands.h" line="94"/>
         <source>Volume (dB)</source>
         <extracomment>Command param label: shown next to the field in the command params dialog</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ձայնի մակարդակ (դԲ)</translation>
     </message>
     <message>
         <location filename="../../src/playback/playbackcommands.h" line="113"/>
@@ -6917,13 +6917,13 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
         <location filename="../../src/project/projectcommands.h" line="63"/>
         <source>File to open</source>
         <extracomment>Command param label: shown next to the field in the command params dialog</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ֆայլ՝ բացելու համար</translation>
     </message>
     <message>
         <location filename="../../src/project/projectcommands.h" line="81"/>
         <source>Media file to import</source>
         <extracomment>Command param label: shown next to the field in the command params dialog</extracomment>
-        <translation type="unfinished"/>
+        <translation>Մեդիա ֆայլ՝ ներմուծման համար</translation>
     </message>
 </context>
 <context>
@@ -6936,7 +6936,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
     <message>
         <location filename="../../muse/framework/diagnostics/internal/savediagnosticfilesscenario.cpp" line="44"/>
         <source>This will create a .zip file with information about your %1 setup to help developers diagnose any problems you are having. You can inspect the contents of this file before sending it to anyone.</source>
-        <translation type="unfinished"/>
+        <translation>Սա կստեղծի .zip ֆայլ՝ ձեր %1-ի կարգավորումների մասին տեղեկությամբ, որը կօգնի մշակողներին ախտորոշել ձեր ունեցած ցանկացած խնդիր: Դուք կարող եք ստուգել այս ֆայլի պարունակությունը՝ նախքան այն որևէ մեկին ուղարկելը:</translation>
     </message>
     <message>
         <location filename="../../muse/framework/diagnostics/internal/diagnosticscommandsregister.cpp" line="37"/>
@@ -8008,7 +8008,7 @@ Try resetting any stretched clips, or mixing and rendering the tracks before ana
     <message>
         <location filename="../../src/effects/builtin_collection/autoduck/autoduckeffect.cpp" line="31"/>
         <source>Auto duck</source>
-        <translation type="unfinished"/>
+        <translation>Ինքնախուսափում</translation>
     </message>
     <message>
         <location filename="../../src/effects/builtin_collection/autoduck/autoduckeffect.cpp" line="85"/>
@@ -10663,7 +10663,7 @@ Please select an area to repair with some audio on at least one side (the more t
     <message>
         <location filename="../../src/effects/builtin_collection/autoduck/AutoDuckView.qml" line="13"/>
         <source>Auto duck</source>
-        <translation type="unfinished"/>
+        <translation>Ինքնախուսափում</translation>
     </message>
     <message>
         <location filename="../../src/effects/builtin_collection/autoduck/AutoDuckView.qml" line="103"/>
@@ -10674,7 +10674,7 @@ Please select an area to repair with some audio on at least one side (the more t
     <message>
         <location filename="../../src/effects/builtin_collection/autoduck/AutoDuckView.qml" line="117"/>
         <source>No available track</source>
-        <translation type="unfinished"/>
+        <translation>Չկա հասանելի թրեք</translation>
     </message>
     <message>
         <location filename="../../src/effects/builtin_collection/autoduck/AutoDuckView.qml" line="145"/>
@@ -10709,7 +10709,7 @@ Please select an area to repair with some audio on at least one side (the more t
     <message>
         <location filename="../../src/effects/builtin_collection/autoduck/AutoDuckView.qml" line="340"/>
         <source>Hold</source>
-        <translation type="unfinished"/>
+        <translation>Պահել</translation>
     </message>
     <message>
         <location filename="../../src/effects/builtin_collection/autoduck/AutoDuckView.qml" line="371"/>
@@ -10980,7 +10980,7 @@ Accessible name of the Distortion effect dropdown that selects the kind of disto
         <location filename="../../src/effects/builtin_collection/distortion/distortionsettingspecs.cpp" line="91"/>
         <source>Noise floor</source>
         <extracomment>Label of the Distortion effect knob that sets the level below which the sound is treated as silence, in decibels</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ֆոնային աղմուկ</translation>
     </message>
     <message>
         <location filename="../../src/effects/builtin_collection/distortion/distortionsettingspecs.cpp" line="93"/>
@@ -10998,7 +10998,7 @@ Accessible name of the Distortion effect dropdown that selects the kind of disto
         <location filename="../../src/effects/builtin_collection/distortion/distortionsettingspecs.cpp" line="104"/>
         <source>Limit</source>
         <extracomment>Label of the Distortion effect knob that sets the level that the sound cannot go above, in decibels</extracomment>
-        <translation type="unfinished"/>
+        <translation>Սահման</translation>
     </message>
     <message>
         <location filename="../../src/effects/builtin_collection/distortion/distortionsettingspecs.cpp" line="106"/>
@@ -11084,13 +11084,13 @@ Accessible name of the Distortion effect dropdown that selects the kind of disto
         <location filename="../../src/effects/builtin_collection/echo/echosettingspecs.cpp" line="17"/>
         <source>Delay time</source>
         <extracomment>Label of the Echo effect control that sets the time between the original sound and each echo, in seconds</extracomment>
-        <translation type="unfinished"/>
+        <translation>Հետաձգման ժամ․</translation>
     </message>
     <message>
         <location filename="../../src/effects/builtin_collection/echo/echosettingspecs.cpp" line="21"/>
         <source>Decay factor</source>
         <extracomment>Label of the Echo effect control that sets how much quieter each echo is than the previous one. A factor, not a time.</extracomment>
-        <translation type="unfinished"/>
+        <translation>Նվազման գործակից</translation>
     </message>
 </context>
 <context>
@@ -11174,7 +11174,7 @@ Accessible name of the Distortion effect dropdown that selects the kind of disto
         <location filename="../../src/effects/builtin_collection/legacycompressor/legacycompressorsettingspecs.cpp" line="21"/>
         <source>Noise floor</source>
         <extracomment>Label of the Legacy Compressor effect knob that sets the level below which the sound is not made louder, in decibels</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ֆոնային աղմուկ</translation>
     </message>
     <message>
         <location filename="../../src/effects/builtin_collection/legacycompressor/legacycompressorsettingspecs.cpp" line="25"/>
@@ -11451,13 +11451,13 @@ Accessible name of the Distortion effect dropdown that selects the kind of disto
         <location filename="../../src/effects/builtin_collection/phaser/phasersettingspecs.cpp" line="19"/>
         <source>LFO frequency</source>
         <extracomment>Label of the Phaser effect knob that sets the speed of the low-frequency oscillator (LFO), in hertz</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ցածր տատանմ. հաճախականութ․</translation>
     </message>
     <message>
         <location filename="../../src/effects/builtin_collection/phaser/phasersettingspecs.cpp" line="23"/>
         <source>LFO start phase</source>
         <extracomment>Label of the Phaser effect knob that sets the start position of the low-frequency oscillator (LFO) cycle, in degrees</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ցածր տատանմ. սկզբնափուլ</translation>
     </message>
     <message>
         <location filename="../../src/effects/builtin_collection/phaser/phasersettingspecs.cpp" line="27"/>
@@ -11469,25 +11469,25 @@ Accessible name of the Distortion effect dropdown that selects the kind of disto
         <location filename="../../src/effects/builtin_collection/phaser/phasersettingspecs.cpp" line="32"/>
         <source>Depth</source>
         <extracomment>Label of the Phaser effect knob that sets how far the filter frequency moves</extracomment>
-        <translation type="unfinished"/>
+        <translation>Խորություն</translation>
     </message>
     <message>
         <location filename="../../src/effects/builtin_collection/phaser/phasersettingspecs.cpp" line="36"/>
         <source>Feedback</source>
         <extracomment>Label of the Phaser effect knob that sets how much of the output goes back into the input, in percent</extracomment>
-        <translation type="unfinished"/>
+        <translation>Հետադարձ կապ</translation>
     </message>
     <message>
         <location filename="../../src/effects/builtin_collection/phaser/phasersettingspecs.cpp" line="40"/>
         <source>Dry/wet</source>
         <extracomment>Label of the Phaser effect knob that sets the mix between the original sound (dry) and the processed sound (wet)</extracomment>
-        <translation type="unfinished"/>
+        <translation>Չոր/թաց:</translation>
     </message>
     <message>
         <location filename="../../src/effects/builtin_collection/phaser/phasersettingspecs.cpp" line="44"/>
         <source>Output gain</source>
         <extracomment>Label of the Phaser effect knob that sets the volume of the result, in decibels</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ելքային ուժգնացում</translation>
     </message>
 </context>
 <context>
@@ -11830,19 +11830,19 @@ Accessible name of the Distortion effect dropdown that selects the kind of disto
         <location filename="../../src/effects/builtin_collection/wahwah/wahwahsettingspecs.cpp" line="17"/>
         <source>LFO frequency</source>
         <extracomment>Label of the Wahwah effect knob that sets the speed of the low-frequency oscillator (LFO), in hertz</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ցածր տատանմ. հաճախականութ․</translation>
     </message>
     <message>
         <location filename="../../src/effects/builtin_collection/wahwah/wahwahsettingspecs.cpp" line="21"/>
         <source>LFO start phase</source>
         <extracomment>Label of the Wahwah effect knob that sets the start position of the low-frequency oscillator (LFO) cycle, in degrees</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ցածր տատանմ. սկզբնափուլ</translation>
     </message>
     <message>
         <location filename="../../src/effects/builtin_collection/wahwah/wahwahsettingspecs.cpp" line="25"/>
         <source>Depth</source>
         <extracomment>Label of the Wahwah effect knob that sets how far the filter frequency moves, in percent</extracomment>
-        <translation type="unfinished"/>
+        <translation>Խորություն</translation>
     </message>
     <message>
         <location filename="../../src/effects/builtin_collection/wahwah/wahwahsettingspecs.cpp" line="29"/>
@@ -11854,13 +11854,13 @@ Accessible name of the Distortion effect dropdown that selects the kind of disto
         <location filename="../../src/effects/builtin_collection/wahwah/wahwahsettingspecs.cpp" line="33"/>
         <source>Wah frequency offset</source>
         <extracomment>Label of the Wahwah effect knob that moves the whole filter sweep up or down in frequency, in percent</extracomment>
-        <translation type="unfinished"/>
+        <translation>Wah հաճախականության օֆսեթ</translation>
     </message>
     <message>
         <location filename="../../src/effects/builtin_collection/wahwah/wahwahsettingspecs.cpp" line="37"/>
         <source>Output gain</source>
         <extracomment>Label of the Wahwah effect knob that sets the volume of the result, in decibels</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ելքային ուժգնացում</translation>
     </message>
 </context>
 <context>
@@ -12325,7 +12325,7 @@ Some codecs may only accept specific values (128k, 192k, 256k, etc.)
     <message>
         <location filename="../../src/importexport/export/internal/au3/au3exporter.cpp" line="425"/>
         <source>There is no audio to export</source>
-        <translation type="unfinished"/>
+        <translation>Արտածելու աուդիո չկա</translation>
     </message>
     <message>
         <location filename="../../src/importexport/export/internal/au3/au3exporter.cpp" line="472"/>
@@ -12486,32 +12486,32 @@ Master effects will be turned back on after export.</source>
         <location filename="../../src/importexport/export/exportcommands.h" line="91"/>
         <location filename="../../src/importexport/export/view/exportaudiostepmodel.cpp" line="95"/>
         <source>Project rate</source>
-        <translation type="unfinished"/>
+        <translation>Նախագծի հաճախակ․</translation>
     </message>
     <message>
         <location filename="../../src/importexport/export/internal/exportcommandoptions.cpp" line="40"/>
         <source>Preset: %1</source>
-        <translation type="unfinished"/>
+        <translation>Նախադրված՝ %1</translation>
     </message>
     <message>
         <location filename="../../src/importexport/export/internal/exportcommandoptions.cpp" line="41"/>
         <source>Variable: %1</source>
-        <translation type="unfinished"/>
+        <translation>Փոփոխական՝ %1</translation>
     </message>
     <message>
         <location filename="../../src/importexport/export/internal/exportcommandoptions.cpp" line="42"/>
         <source>Average: %1</source>
-        <translation type="unfinished"/>
+        <translation>Միջին՝ %1</translation>
     </message>
     <message>
         <location filename="../../src/importexport/export/internal/exportcommandoptions.cpp" line="43"/>
         <source>Constant: %1</source>
-        <translation type="unfinished"/>
+        <translation>Հաստատուն՝ %1</translation>
     </message>
     <message>
         <location filename="../../src/importexport/export/internal/exportcommandoptions.cpp" line="179"/>
         <source>Unknown export format: %1</source>
-        <translation type="unfinished"/>
+        <translation>Անհայտ արտածման ձևաչափ՝ %1</translation>
     </message>
     <message>
         <location filename="../../src/importexport/export/internal/exportcommandoptions.cpp" line="225"/>
@@ -12521,22 +12521,22 @@ Master effects will be turned back on after export.</source>
     <message>
         <location filename="../../src/importexport/export/view/exportaudiostepmodel.cpp" line="36"/>
         <source>WAV</source>
-        <translation type="unfinished"/>
+        <translation>WAV</translation>
     </message>
     <message>
         <location filename="../../src/importexport/export/view/exportaudiostepmodel.cpp" line="37"/>
         <source>MP3</source>
-        <translation type="unfinished"/>
+        <translation>MP3</translation>
     </message>
     <message>
         <location filename="../../src/importexport/export/view/exportaudiostepmodel.cpp" line="38"/>
         <source>FLAC</source>
-        <translation type="unfinished"/>
+        <translation>FLAC</translation>
     </message>
     <message>
         <location filename="../../src/importexport/export/view/exportaudiostepmodel.cpp" line="39"/>
         <source>Ogg Vorbis</source>
-        <translation type="unfinished"/>
+        <translation>Ogg Vorbis</translation>
     </message>
     <message>
         <location filename="../../src/importexport/export/view/exportaudiostepmodel.cpp" line="43"/>
@@ -12566,7 +12566,7 @@ Master effects will be turned back on after export.</source>
     <message>
         <location filename="../../src/importexport/export/view/exportaudiostepmodel.cpp" line="319"/>
         <source>Bit rate mode</source>
-        <translation type="unfinished"/>
+        <translation>Բիթային արագության ռեժիմ</translation>
     </message>
     <message>
         <location filename="../../src/importexport/export/view/exportaudiostepmodel.cpp" line="325"/>
@@ -12576,7 +12576,7 @@ Master effects will be turned back on after export.</source>
     <message>
         <location filename="../../src/importexport/export/view/exportaudiostepmodel.cpp" line="359"/>
         <source>Bit depth</source>
-        <translation type="unfinished"/>
+        <translation>Բիթային խորություն</translation>
     </message>
     <message>
         <location filename="../../src/importexport/export/view/exportaudiostepmodel.cpp" line="361"/>
@@ -15796,7 +15796,7 @@ Please download the latest version of ‘LAME for Audacity’.</source>
     <message>
         <location filename="../../au3/modules/import-export/mod-ogg/ExportOGG.cpp" line="99"/>
         <source>Quality %1 (~%2 kbit/s)</source>
-        <translation type="unfinished"/>
+        <translation>Որակ %1 (~%2 կբիթ/վ)</translation>
     </message>
     <message>
         <location filename="../../au3/modules/import-export/mod-ogg/ExportOGG.cpp" line="204"/>
@@ -16488,12 +16488,12 @@ In addition, Mastering MuseScore features a supportive community of musicians, w
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/EditMacroDialog.qml" line="21"/>
         <source>Edit macro</source>
-        <translation type="unfinished"/>
+        <translation>Խմբագրել մակրոն</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/EditMacroDialog.qml" line="105"/>
         <source>Search commands</source>
-        <translation type="unfinished"/>
+        <translation>Որոնել հրամանները</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/EditMacroDialog.qml" line="261"/>
@@ -16505,7 +16505,7 @@ In addition, Mastering MuseScore features a supportive community of musicians, w
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/EditMacroDialog.qml" line="275"/>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroItem.qml" line="150"/>
         <source>Run on files…</source>
-        <translation type="unfinished"/>
+        <translation>Գործարկել ֆայլերի վրա…</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/EditMacroDialog.qml" line="293"/>
@@ -16515,7 +16515,7 @@ In addition, Mastering MuseScore features a supportive community of musicians, w
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/AvailableCommandsList.qml" line="34"/>
         <source>Available commands</source>
-        <translation type="unfinished"/>
+        <translation>Հասանելի հրամաններ</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroCommandItem.qml" line="166"/>
@@ -16525,12 +16525,12 @@ In addition, Mastering MuseScore features a supportive community of musicians, w
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroCommandItem.qml" line="166"/>
         <source>Move %1</source>
-        <translation type="unfinished"/>
+        <translation>Տեղափոխել %1</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroCommandItem.qml" line="248"/>
         <source>Step %1</source>
-        <translation type="unfinished"/>
+        <translation>Քայլ %1</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroCommandItem.qml" line="354"/>
@@ -16540,17 +16540,17 @@ In addition, Mastering MuseScore features a supportive community of musicians, w
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroCommandItem.qml" line="396"/>
         <source>Edit command</source>
-        <translation type="unfinished"/>
+        <translation>Խմբագրել հրամանը</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroCommandItem.qml" line="412"/>
         <source>Move up</source>
-        <translation type="unfinished"/>
+        <translation>Տեղափոխել վերև</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroCommandItem.qml" line="417"/>
         <source>Move down</source>
-        <translation type="unfinished"/>
+        <translation>Տեղափոխել ներքև</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroCommandItem.qml" line="423"/>
@@ -16561,17 +16561,17 @@ In addition, Mastering MuseScore features a supportive community of musicians, w
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroCommandItem.qml" line="430"/>
         <source>Command menu</source>
-        <translation type="unfinished"/>
+        <translation>Հրամանների մենյու</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroCommandsTable.qml" line="27"/>
         <source>Macro commands</source>
-        <translation type="unfinished"/>
+        <translation>Մակրոյի հրամաններ</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroCommandsTable.qml" line="96"/>
         <source>Step</source>
-        <translation type="unfinished"/>
+        <translation>Քայլ</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroCommandsTable.qml" line="128"/>
@@ -16581,7 +16581,7 @@ In addition, Mastering MuseScore features a supportive community of musicians, w
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroCommandsTable.qml" line="160"/>
         <source>Actions</source>
-        <translation type="unfinished"/>
+        <translation>Գործողություններ</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroCommandsTable.qml" line="258"/>
@@ -16591,7 +16591,7 @@ In addition, Mastering MuseScore features a supportive community of musicians, w
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroItem.qml" line="107"/>
         <source>Run macro “%1”</source>
-        <translation type="unfinished"/>
+        <translation>Գործարկել “%1” մակրոն</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroItem.qml" line="142"/>
@@ -16606,62 +16606,62 @@ In addition, Mastering MuseScore features a supportive community of musicians, w
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroItem.qml" line="154"/>
         <source>Export…</source>
-        <translation type="unfinished"/>
+        <translation>Արտածել...</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroItem.qml" line="167"/>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroTitleBar.qml" line="89"/>
         <source>Macro menu</source>
-        <translation type="unfinished"/>
+        <translation>Մակրոների մենյու</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroManagerHeader.qml" line="46"/>
         <source>Macros</source>
-        <translation type="unfinished"/>
+        <translation>Մակրոներ</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroManagerHeader.qml" line="64"/>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/MacroNameDialog.qml" line="18"/>
         <source>New macro</source>
-        <translation type="unfinished"/>
+        <translation>Նոր մակրո</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroTitleBar.qml" line="69"/>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/macroactions.cpp" line="29"/>
         <source>Rename macro</source>
-        <translation type="unfinished"/>
+        <translation>Վերանվանել մակրոն</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroTitleBar.qml" line="73"/>
         <source>Export macro…</source>
-        <translation type="unfinished"/>
+        <translation>Արտածել մակրոն...</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroTitleBar.qml" line="78"/>
         <source>Remove all steps</source>
-        <translation type="unfinished"/>
+        <translation>Հեռացնել բոլոր քայլերը</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroTitleBar.qml" line="82"/>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/macroactions.cpp" line="88"/>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/macroactions.cpp" line="94"/>
         <source>Delete macro</source>
-        <translation type="unfinished"/>
+        <translation>Ջնջել մակրոն</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/RunOnFilesItem.qml" line="26"/>
         <source>Queued</source>
-        <translation type="unfinished"/>
+        <translation>Հերթում է</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/RunOnFilesItem.qml" line="28"/>
         <source>Processing</source>
-        <translation type="unfinished"/>
+        <translation>Մշակում</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/RunOnFilesItem.qml" line="30"/>
         <source>Complete</source>
-        <translation type="unfinished"/>
+        <translation>Պատրաստ է</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/RunOnFilesItem.qml" line="32"/>
@@ -16676,7 +16676,7 @@ In addition, Mastering MuseScore features a supportive community of musicians, w
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/RunOnFilesTable.qml" line="43"/>
         <source>File path</source>
-        <translation type="unfinished"/>
+        <translation>Ֆայլի տեղանք</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/RunOnFilesTable.qml" line="55"/>
@@ -16686,22 +16686,22 @@ In addition, Mastering MuseScore features a supportive community of musicians, w
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/MacroManagerPanel.qml" line="89"/>
         <source>You don’t have any macros yet</source>
-        <translation type="unfinished"/>
+        <translation>Դուք դեռ որևէ մակրո չունեք</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/MacroNameDialog.qml" line="76"/>
         <source>Macro name</source>
-        <translation type="unfinished"/>
+        <translation>Մակրոյի անուն</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/MacroNameDialog.qml" line="124"/>
         <source>A macro with this name already exists</source>
-        <translation type="unfinished"/>
+        <translation>Մակրոն այս անունով արդեն կա</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/RunOnFilesDialog.qml" line="22"/>
         <source>Run on files</source>
-        <translation type="unfinished"/>
+        <translation>Գործարկել ֆայլերի վրա</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/RunOnFilesDialog.qml" line="103"/>
@@ -16711,18 +16711,19 @@ In addition, Mastering MuseScore features a supportive community of musicians, w
     <message>
         <location filename="../../src/macromanager/internal/macrorunner.cpp" line="160"/>
         <source>Step %1 of “%2”: %3</source>
-        <translation type="unfinished"/>
+        <translation>Քայլ “%2”-ից %1՝ %3</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/internal/macrorunner.cpp" line="165"/>
         <source>The macro uses steps that do not exist:
 %1</source>
-        <translation type="unfinished"/>
+        <translation>Մակրոն օգտագործում է գոյություն չունեցող քայլեր՝
+%1</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/internal/macrorunner.cpp" line="197"/>
         <source>macro “%1”</source>
-        <translation type="unfinished"/>
+        <translation>մակրո “%1”</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/internal/macrorunner.cpp" line="292"/>
@@ -16732,78 +16733,78 @@ In addition, Mastering MuseScore features a supportive community of musicians, w
     <message>
         <location filename="../../src/macromanager/internal/macrorunner.cpp" line="328"/>
         <source>The step type “%1” is not available</source>
-        <translation type="unfinished"/>
+        <translation>“%1” քայլի տեսակը հասանելի չէ</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/internal/macrorunner.cpp" line="339"/>
         <source>Macro “%1” not found</source>
-        <translation type="unfinished"/>
+        <translation>“%1” մակրոն չի գտնվել</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/internal/macrorunner.cpp" line="377"/>
         <source>“%1” ran successfully</source>
-        <translation type="unfinished"/>
+        <translation>“%1”-ը հաջողությամբ գործարկվեց</translation>
     </message>
     <message numerus="yes">
         <location filename="../../src/macromanager/internal/macrorunner.cpp" line="378"/>
         <source>%n step(s) applied to the project</source>
-        <translation type="unfinished"><numerusform></numerusform><numerusform></numerusform></translation>
+        <translation><numerusform>Նախագծին կիրառվել է %n քայլ(եր)</numerusform><numerusform>Նախագծին կիրառվել է %n քայլ(եր)</numerusform></translation>
     </message>
     <message>
         <location filename="../../src/macromanager/internal/macrorunner.cpp" line="381"/>
         <source>Macro completed</source>
-        <translation type="unfinished"/>
+        <translation>Մակրոն պատրաստ է</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/internal/macrorunner.cpp" line="393"/>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/runonfileslauncher.cpp" line="17"/>
         <source>The macro could not be completed</source>
-        <translation type="unfinished"/>
+        <translation>Մակրոն չկարողացավ ավարտել</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/internal/macroserialization.cpp" line="90"/>
         <source>macro has no name</source>
-        <translation type="unfinished"/>
+        <translation>մակրոն անուն չունի</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/internal/macroserialization.cpp" line="104"/>
         <source>macro step has no macro name</source>
-        <translation type="unfinished"/>
+        <translation>մակրոյի քայլը անուն չունի</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/internal/macroserialization.cpp" line="114"/>
         <source>custom macro step has no id</source>
-        <translation type="unfinished"/>
+        <translation>անհատական մակրոյի քայլը չունի id</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/internal/macroserialization.cpp" line="123"/>
         <source>macro step has an invalid command</source>
-        <translation type="unfinished"/>
+        <translation>մակրոյի քայլը ունի անվավեր հրաման</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/internal/macrosrepository.cpp" line="125"/>
         <source>Macro “%1” calls itself</source>
-        <translation type="unfinished"/>
+        <translation>“%1” մակրոն ինքն իրեն է կանչում</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/internal/macrosrepository.cpp" line="126"/>
         <source>Macro “%1” calls itself through “%2”</source>
-        <translation type="unfinished"/>
+        <translation>“%1” մակրոն “%2”-ով ինքն իրեն է կանչում</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/internal/macrosrepository.cpp" line="338"/>
         <source>Invalid macro file</source>
-        <translation type="unfinished"/>
+        <translation>Անվավեր մակրոյի ֆայլ</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/macroactions.cpp" line="41"/>
         <source>The macro could not be renamed</source>
-        <translation type="unfinished"/>
+        <translation>Մակրոն չկարողացավ վերանվանել</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/macroactions.cpp" line="83"/>
         <source>“%1” will be deleted</source>
-        <translation type="unfinished"/>
+        <translation>“%1”-ը կջնջվի</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/macroactions.cpp" line="84"/>
@@ -16813,45 +16814,45 @@ In addition, Mastering MuseScore features a supportive community of musicians, w
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/macroactions.cpp" line="104"/>
         <source>The macro could not be deleted</source>
-        <translation type="unfinished"/>
+        <translation>Մակրոն չկարողացավ ջնջել</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/macroactions.cpp" line="114"/>
         <source>Export macro</source>
-        <translation type="unfinished"/>
+        <translation>Արտածել մակրոն</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/macroactions.cpp" line="121"/>
         <source>The macro could not be exported</source>
-        <translation type="unfinished"/>
+        <translation>Մակրոն չկարողացավ արտածել</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroManagerHeader.qml" line="104"/>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/internal/MacroManagerHeader.qml" line="109"/>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/macroactions.cpp" line="127"/>
         <source>Import macro</source>
-        <translation type="unfinished"/>
+        <translation>Ներմուծել մակրոն</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/macroactions.cpp" line="155"/>
         <source>Macro files</source>
-        <translation type="unfinished"/>
+        <translation>Մակրո ֆայլեր</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/macrocommandsmodel.cpp" line="413"/>
         <source>The macro could not be saved</source>
-        <translation type="unfinished"/>
+        <translation>Մակրոն չկարողացավ պահպանվել</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/macromanagermodel.cpp" line="131"/>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/macromanagermodel.cpp" line="145"/>
         <source>The macro could not be imported</source>
-        <translation type="unfinished"/>
+        <translation>Մակրոն չկարողացավ ներմուծել</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/macromanagermodel.cpp" line="195"/>
         <source>Some commands of this macro are not available</source>
-        <translation type="unfinished"/>
+        <translation>Այս մակրոյի որոշ հրամաններ հասանելի չեն</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/macromanagermodel.cpp" line="196"/>
@@ -16861,7 +16862,7 @@ In addition, Mastering MuseScore features a supportive community of musicians, w
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/macromanagermodel.cpp" line="206"/>
         <source>Replace macro?</source>
-        <translation type="unfinished"/>
+        <translation>Փոխարինե՞լ մակրոն</translation>
     </message>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/macromanagermodel.cpp" line="207"/>
@@ -16876,7 +16877,7 @@ In addition, Mastering MuseScore features a supportive community of musicians, w
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/runonfileslauncher.cpp" line="56"/>
         <source>Select files</source>
-        <translation type="unfinished"/>
+        <translation>Ընտրել ֆայլեր</translation>
     </message>
 </context>
 <context>
@@ -17160,7 +17161,7 @@ In addition, Mastering MuseScore features a supportive community of musicians, w
         <location filename="../../src/importexport/export/view/metadatamodel.h" line="72"/>
         <location filename="../../src/project/internal/au3/au3metadata.h" line="42"/>
         <source>GENRE</source>
-        <translation type="unfinished"/>
+        <translation>ԺԱՆՐ</translation>
     </message>
     <message>
         <location filename="../../src/importexport/export/view/metadatamodel.h" line="73"/>
@@ -18218,12 +18219,12 @@ It will not be loaded.</source>
         <location filename="../../src/playback/view/common/playbackstatusmodel.cpp" line="48"/>
         <source>Playing at %1%</source>
         <extracomment>%1 is the playback speed, as a percentage of the normal speed</extracomment>
-        <translation type="unfinished"/>
+        <translation>Նվագում է %1% արագությամբ</translation>
     </message>
     <message>
         <location filename="../../src/playback/view/common/playbackstatusmodel.cpp" line="52"/>
         <source>Paused</source>
-        <translation type="unfinished"/>
+        <translation>Դադարեցված</translation>
     </message>
     <message>
         <location filename="../../src/playback/view/common/playbackstatusmodel.cpp" line="55"/>
@@ -19069,7 +19070,7 @@ It will not be loaded.</source>
     <message>
         <location filename="../../src/preferences/qml/Audacity/Preferences/internal/PlayAtSpeedSection.qml" line="14"/>
         <source>Play-at-speed</source>
-        <translation type="unfinished"/>
+        <translation>Նվագել արագությամբ</translation>
     </message>
     <message>
         <location filename="../../src/preferences/qml/Audacity/Preferences/internal/PlayAtSpeedSection.qml" line="21"/>
@@ -19506,7 +19507,7 @@ It will not be loaded.</source>
     <message>
         <location filename="../../src/project/internal/opensaveprojectscenario.cpp" line="783"/>
         <source>Project not saved</source>
-        <translation type="unfinished"/>
+        <translation>Նախագիծը չի պահպանվել</translation>
     </message>
     <message>
         <location filename="../../src/project/internal/opensaveprojectscenario.cpp" line="800"/>
@@ -19586,7 +19587,7 @@ You can manage this file from your updated projects page on audio.com</source>
     <message>
         <location filename="../../src/project/internal/projectactionscontroller.cpp" line="1068"/>
         <source>Use default location</source>
-        <translation type="unfinished"/>
+        <translation>Օգտագործել լռելյայն տեղանք</translation>
     </message>
     <message>
         <location filename="../../src/project/internal/projectactionscontroller.cpp" line="1071"/>
@@ -19632,7 +19633,7 @@ Use the default location instead? It can be changed later in Preferences.</sourc
     <message>
         <location filename="../../src/project/internal/projectactionscontroller.cpp" line="1379"/>
         <source>Recover…</source>
-        <translation type="unfinished"/>
+        <translation>Վերականգնել․․․</translation>
     </message>
     <message>
         <location filename="../../src/project/internal/projectactionscontroller.cpp" line="1382"/>
@@ -19718,7 +19719,7 @@ Please remove the write protection by checking the file’s properties, ensuring
     <message>
         <location filename="../../src/project/projecterrors.cpp" line="70"/>
         <source>“%1” contains audio but no project document.</source>
-        <translation type="unfinished"/>
+        <translation>«%1»-ը պարունակում է աուդիո, սակայն նախագծի փաստաթուղթ չկա։</translation>
     </message>
     <message>
         <location filename="../../src/project/qml/Audacity/Project/internal/ProjectsPage/DefaultProjectListView.qml" line="226"/>
@@ -19738,7 +19739,7 @@ Please remove the write protection by checking the file’s properties, ensuring
     <message>
         <location filename="../../src/au3wrap/internal/au3project.cpp" line="223"/>
         <source>“%1” is damaged: %2</source>
-        <translation type="unfinished"/>
+        <translation>“%1”-ը վնասված է՝ %2</translation>
     </message>
 </context>
 <context>
@@ -20545,7 +20546,7 @@ Please try again and select an original name.</source>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="15"/>
         <source>Project recovery</source>
-        <translation type="unfinished"/>
+        <translation>Պրոյեկտի վերականգնում</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="55"/>
@@ -20560,17 +20561,17 @@ Please try again and select an original name.</source>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="59"/>
         <source>A newer version of Audacity saved this project</source>
-        <translation type="unfinished"/>
+        <translation>Այս նախագիծը պահպանվել է Audacity-ի ավելի նոր տարբերակով։</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="61"/>
         <source>This file is not a readable Audacity project</source>
-        <translation type="unfinished"/>
+        <translation>Այս ֆայլը ընթերցելի Audacity նախագիծ չէ</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="63"/>
         <source>This tool cannot repair this damage yet</source>
-        <translation type="unfinished"/>
+        <translation>Այս գործիքը դեռ չի կարող վերականգնել այս վնասը։</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="65"/>
@@ -20585,7 +20586,7 @@ Please try again and select an original name.</source>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="74"/>
         <source>1. Lossless recovery</source>
-        <translation type="unfinished"/>
+        <translation>1․ Առանց կորուստների վերականգնում</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="75"/>
@@ -20595,7 +20596,7 @@ Please try again and select an original name.</source>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="79"/>
         <source>2. Lossy recovery</source>
-        <translation type="unfinished"/>
+        <translation>2․ Կորուստներով վերականգնում</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="80"/>
@@ -20605,7 +20606,7 @@ Please try again and select an original name.</source>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="84"/>
         <source>3. Database recovery</source>
-        <translation type="unfinished"/>
+        <translation>3․ Տվյալների բազայի վերականգնում</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="85"/>
@@ -20615,32 +20616,32 @@ Please try again and select an original name.</source>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="92"/>
         <source>Lossless recovery</source>
-        <translation type="unfinished"/>
+        <translation>Առանց կորուստների վերականգնում</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="94"/>
         <source>Lossy recovery</source>
-        <translation type="unfinished"/>
+        <translation>Կորուստներով վերականգնում</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="96"/>
         <source>Database recovery</source>
-        <translation type="unfinished"/>
+        <translation>Տվյալների բազայի վերականգնում</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="104"/>
         <source>PASSED</source>
-        <translation type="unfinished"/>
+        <translation>ԱՆՑԱԾ Է</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="106"/>
         <source>FAILED</source>
-        <translation type="unfinished"/>
+        <translation>ՉՍՏԱՑՎԵՑ</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="108"/>
         <source>NOT CHECKED</source>
-        <translation type="unfinished"/>
+        <translation>ՉԻ ՍՏՈՒԳՎԵԼ</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="178"/>
@@ -20666,22 +20667,22 @@ Please try again and select an original name.</source>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="239"/>
         <source>“%1”, clip “%2”: %3 s to %4 s</source>
         <extracomment>A missing piece of audio: the track name, the clip name, then its start and end in seconds</extracomment>
-        <translation type="unfinished"/>
+        <translation>“%1”, հոլովակ “%2”՝ %3 վ․-ից %4 վ</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="302"/>
         <source>Send diagnostics report</source>
-        <translation type="unfinished"/>
+        <translation>Ուղարկել ախտորոշման հաշվետվություններ</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="353"/>
         <source>Run lossy recovery</source>
-        <translation type="unfinished"/>
+        <translation>Գործարկել կորուստներով վերականգնում</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="363"/>
         <source>Open project</source>
-        <translation type="unfinished"/>
+        <translation>Բացել պրոյեկտը</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="394"/>
@@ -20708,7 +20709,7 @@ Please try again and select an original name.</source>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="414"/>
         <source>Audacity projects</source>
-        <translation type="unfinished"/>
+        <translation>Audacity նախագծեր</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="427"/>
@@ -20738,12 +20739,12 @@ Please try again and select an original name.</source>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="496"/>
         <source>Analysis complete</source>
-        <translation type="unfinished"/>
+        <translation>Վերլուծությունը ավարտվեց</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="496"/>
         <source>Analysis failed</source>
-        <translation type="unfinished"/>
+        <translation>Վերլուծությունը չստացվեց</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="497"/>
@@ -20753,12 +20754,12 @@ Please try again and select an original name.</source>
     <message numerus="yes">
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="540"/>
         <source>%n Track(s)</source>
-        <translation type="unfinished"><numerusform></numerusform><numerusform></numerusform></translation>
+        <translation><numerusform>%n Թրեք(ներ)</numerusform><numerusform>%n Թրեք(ներ)</numerusform></translation>
     </message>
     <message numerus="yes">
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="541"/>
         <source>%n Clip(s)</source>
-        <translation type="unfinished"><numerusform></numerusform><numerusform></numerusform></translation>
+        <translation><numerusform>%n Հոլովակ(ներ)</numerusform><numerusform>%n Հոլովակ(ներ)</numerusform></translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="543"/>
@@ -20784,38 +20785,38 @@ Please try again and select an original name.</source>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="580"/>
         <source>Summary</source>
-        <translation type="unfinished"/>
+        <translation>Ամփոփում</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="584"/>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="834"/>
         <source>Missing blocks</source>
-        <translation type="unfinished"/>
+        <translation>Բացակայող բլոկներ</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="597"/>
         <source>Database status</source>
-        <translation type="unfinished"/>
+        <translation>Տվյալների բազայի կարգավիճակ</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="600"/>
         <source>Integrity check:</source>
-        <translation type="unfinished"/>
+        <translation>Ամբողջականության ստուգում՝</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="604"/>
         <source>Project state</source>
-        <translation type="unfinished"/>
+        <translation>Նախագծի վիճակ</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="607"/>
         <source>Autosave data:</source>
-        <translation type="unfinished"/>
+        <translation>Ավտոմատ պահպանման տվյալներ՝</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="608"/>
         <source>Present</source>
-        <translation type="unfinished"/>
+        <translation>Ներկա</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="608"/>
@@ -20825,7 +20826,7 @@ Please try again and select an original name.</source>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="611"/>
         <source>Missing blocks:</source>
-        <translation type="unfinished"/>
+        <translation>Բացակայող բլոկներ՝</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="615"/>
@@ -20835,12 +20836,12 @@ Please try again and select an original name.</source>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="619"/>
         <source>Statistics</source>
-        <translation type="unfinished"/>
+        <translation>Վիճակագրություն</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="624"/>
         <source>Project version:</source>
-        <translation type="unfinished"/>
+        <translation>Նախագծի տարբերակ՝</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="628"/>
@@ -20850,12 +20851,12 @@ Please try again and select an original name.</source>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="632"/>
         <source>Tracks:</source>
-        <translation type="unfinished"/>
+        <translation>Թրեքներ՝</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="636"/>
         <source>Clips:</source>
-        <translation type="unfinished"/>
+        <translation>Հոլովակներ՝</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="641"/>
@@ -20865,12 +20866,12 @@ Please try again and select an original name.</source>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="669"/>
         <source>Advanced tools</source>
-        <translation type="unfinished"/>
+        <translation>Լրացուցիչ գործիքներ</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="694"/>
         <source>Choose a recovery method</source>
-        <translation type="unfinished"/>
+        <translation>Ընտրել վերականգման մեթոդը</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="695"/>
@@ -20905,7 +20906,7 @@ Please try again and select an original name.</source>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="890"/>
         <source>Recovery failed</source>
-        <translation type="unfinished"/>
+        <translation>Վերականգնումը չստացվեց</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="890"/>
@@ -20920,22 +20921,22 @@ Please try again and select an original name.</source>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="923"/>
         <source>Method used</source>
-        <translation type="unfinished"/>
+        <translation>Օգտագործված մեթոդ</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="938"/>
         <source>Recovered file</source>
-        <translation type="unfinished"/>
+        <translation>Վերականգնված ֆայլ</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/ProjectRecoveryDialog.qml" line="958"/>
         <source>Open the project to check what’s missing. If important content didn’t come back, you can try another method.</source>
-        <translation type="unfinished"/>
+        <translation>Բացե՛ք նախագիծը՝ ստուգելու համար, թե ինչն է պակասում։ Եթե կարևոր բովանդակությունը չի վերականգնվել, կարող եք փորձել այլ եղանակ։</translation>
     </message>
     <message>
         <location filename="../../src/projectrecovery/qml/Audacity/ProjectRecovery/projectrecoverywizardmodel.cpp" line="390"/>
         <source>Recovered</source>
-        <translation type="unfinished"/>
+        <translation>Վերականգնված է</translation>
     </message>
 </context>
 <context>
@@ -21542,7 +21543,7 @@ Please try again and select an original name.</source>
     <message>
         <location filename="../../src/projectscene/qml/Audacity/ProjectScene/tracksitemsview/VerticalRulersPanel.qml" line="93"/>
         <source>Track %1: %2, vertical ruler</source>
-        <translation type="unfinished"/>
+        <translation>Թրեք %1՝ %2, ուղղահայաց քանոն</translation>
     </message>
     <message>
         <location filename="../../src/projectscene/qml/Audacity/ProjectScene/trackspanel/audio/PanKnob.qml" line="29"/>
@@ -21562,37 +21563,37 @@ Please try again and select an original name.</source>
     <message>
         <location filename="../../src/projectscene/qml/Audacity/ProjectScene/tracksitemsview/ClipFadeHandle.qml" line="55"/>
         <source>Remove fade-in</source>
-        <translation type="unfinished"/>
+        <translation>Հեռացնել աճեցումը</translation>
     </message>
     <message>
         <location filename="../../src/projectscene/qml/Audacity/ProjectScene/tracksitemsview/ClipFadeHandle.qml" line="55"/>
         <source>Remove fade-out</source>
-        <translation type="unfinished"/>
+        <translation>Հեռացնել նվազեցումը</translation>
     </message>
     <message>
         <location filename="../../src/projectscene/qml/Audacity/ProjectScene/tracksitemsview/clipfades/ClipFadesEditDialog.qml" line="17"/>
         <source>Edit fades - %1</source>
-        <translation type="unfinished"/>
+        <translation>Փոխել ֆեյդերը - %1</translation>
     </message>
     <message numerus="yes">
         <location filename="../../src/projectscene/qml/Audacity/ProjectScene/tracksitemsview/clipfades/ClipFadesEditDialog.qml" line="17"/>
         <source>%n clips</source>
-        <translation type="unfinished"><numerusform></numerusform><numerusform></numerusform></translation>
+        <translation><numerusform>%n հոլովակ</numerusform><numerusform>%n հոլովակներ</numerusform></translation>
     </message>
     <message>
         <location filename="../../src/projectscene/qml/Audacity/ProjectScene/tracksitemsview/clipfades/ClipFadesEditDialog.qml" line="72"/>
         <source>Fade-in</source>
-        <translation type="unfinished"/>
+        <translation>Աճեցնել</translation>
     </message>
     <message>
         <location filename="../../src/projectscene/qml/Audacity/ProjectScene/tracksitemsview/clipfades/ClipFadesEditDialog.qml" line="93"/>
         <source>Fade-out</source>
-        <translation type="unfinished"/>
+        <translation>Նվազեցնել</translation>
     </message>
     <message>
         <location filename="../../src/projectscene/qml/Audacity/ProjectScene/tracksitemsview/clipfades/FadeSection.qml" line="55"/>
         <source>Mixed</source>
-        <translation type="unfinished"/>
+        <translation>Խառը</translation>
     </message>
     <message>
         <location filename="../../src/projectscene/qml/Audacity/ProjectScene/tracksitemsview/clipfades/FadeSection.qml" line="79"/>
@@ -21602,12 +21603,12 @@ Please try again and select an original name.</source>
     <message>
         <location filename="../../src/projectscene/qml/Audacity/ProjectScene/tracksitemsview/clipfades/FadeSection.qml" line="131"/>
         <source>Shape</source>
-        <translation type="unfinished"/>
+        <translation>Ձև</translation>
     </message>
     <message>
         <location filename="../../src/projectscene/qml/Audacity/ProjectScene/tracksitemsview/FadeTypeOptions.qml" line="14"/>
         <source>S-curve</source>
-        <translation type="unfinished"/>
+        <translation>S-աձև կոր</translation>
     </message>
     <message>
         <location filename="../../src/projectscene/qml/Audacity/ProjectScene/tracksitemsview/FadeTypeOptions.qml" line="18"/>
@@ -21617,7 +21618,7 @@ Please try again and select an original name.</source>
     <message>
         <location filename="../../src/projectscene/qml/Audacity/ProjectScene/tracksitemsview/FadeTypeOptions.qml" line="22"/>
         <source>Exponential</source>
-        <translation type="unfinished"/>
+        <translation>Էքսպոնենցիալ</translation>
     </message>
     <message>
         <location filename="../../src/projectscene/qml/Audacity/ProjectScene/tracksitemsview/FadeTypeOptions.qml" line="26"/>
@@ -21627,7 +21628,7 @@ Please try again and select an original name.</source>
     <message>
         <location filename="../../src/projectscene/qml/Audacity/ProjectScene/tracksitemsview/FadeTypeOptions.qml" line="30"/>
         <source>Square root</source>
-        <translation type="unfinished"/>
+        <translation>Արմատ</translation>
     </message>
     <message>
         <location filename="../../src/projectscene/qml/Audacity/ProjectScene/tracksitemsview/FadeTypeOptions.qml" line="34"/>
@@ -21638,7 +21639,7 @@ Please try again and select an original name.</source>
         <location filename="../../src/projectscene/view/tracksitemsview/clipfadeseditmodel.cpp" line="68"/>
         <location filename="../../src/projectscene/view/tracksitemsview/clipfadeseditmodel.cpp" line="69"/>
         <source>Edited fades</source>
-        <translation type="unfinished"/>
+        <translation>Փոխված ֆեյդները</translation>
     </message>
 </context>
 <context>
@@ -21713,7 +21714,10 @@ Please try again and select an original name.</source>
 
 • Other applications are competing with Audacity for processor time
 • You are saving directly to a slow external storage device</source>
-        <translation type="unfinished"/>
+        <translation>Ձայնագրված աուդիոն կորել է նշված վայրերում։ Հնարավոր պատճառներ՝
+
+• Այլ ծրագրերը մրցում են Audacity-ի հետ պրոցեսորի ժամանակի համար
+• Դուք ուղղակիորեն պահպանում եք դանդաղ արտաքին հիշասարքի վրա</translation>
     </message>
     <message>
         <location filename="../../src/record/internal/au3/au3record.cpp" line="792"/>
@@ -21795,7 +21799,7 @@ Please connect an input device and rescan.</source>
     <message>
         <location filename="../../src/record/qml/Audacity/Record/SoundActivationLevelControl.qml" line="70"/>
         <source>Activation level</source>
-        <translation type="unfinished"/>
+        <translation>Ակտիվացման մակարդակ</translation>
     </message>
     <message>
         <location filename="../../src/record/qml/Audacity/Record/SoundActivationLevelDialog.qml" line="15"/>
@@ -21806,7 +21810,7 @@ Please connect an input device and rescan.</source>
         <location filename="../../src/record/qml/Audacity/Record/TimedRecordingDialog.qml" line="16"/>
         <location filename="../../src/record/qml/Audacity/Record/TimedRecordingProgressDialog.qml" line="15"/>
         <source>Timed recording</source>
-        <translation type="unfinished"/>
+        <translation>Ժամային ձայնագրություն</translation>
     </message>
     <message>
         <location filename="../../src/record/qml/Audacity/Record/TimedRecordingDialog.qml" line="33"/>
@@ -21818,7 +21822,7 @@ Please connect an input device and rescan.</source>
     <message>
         <location filename="../../src/record/qml/Audacity/Record/TimedRecordingDialog.qml" line="170"/>
         <source>Date</source>
-        <translation type="unfinished"/>
+        <translation>Ամսաթիվ</translation>
     </message>
     <message>
         <location filename="../../src/record/qml/Audacity/Record/TimedRecordingDialog.qml" line="187"/>
@@ -21828,12 +21832,12 @@ Please connect an input device and rescan.</source>
     <message>
         <location filename="../../src/record/qml/Audacity/Record/TimedRecordingDialog.qml" line="318"/>
         <source>Start recording</source>
-        <translation type="unfinished"/>
+        <translation>Սկսել ձայնագրությունը</translation>
     </message>
     <message>
         <location filename="../../src/record/qml/Audacity/Record/TimedRecordingDialog.qml" line="325"/>
         <source>Now</source>
-        <translation type="unfinished"/>
+        <translation>Հիմա</translation>
     </message>
     <message>
         <location filename="../../src/record/qml/Audacity/Record/TimedRecordingDialog.qml" line="337"/>
@@ -21844,7 +21848,7 @@ Please connect an input device and rescan.</source>
     <message>
         <location filename="../../src/record/qml/Audacity/Record/TimedRecordingDialog.qml" line="377"/>
         <source>End recording</source>
-        <translation type="unfinished"/>
+        <translation>Ավարտել ձայնագրությունը</translation>
     </message>
     <message>
         <location filename="../../src/record/qml/Audacity/Record/TimedRecordingDialog.qml" line="384"/>
@@ -21875,7 +21879,7 @@ Please connect an input device and rescan.</source>
     <message>
         <location filename="../../src/record/qml/Audacity/Record/TimedRecordingDialog.qml" line="524"/>
         <source>Quit Audacity</source>
-        <translation type="unfinished"/>
+        <translation>Դուրս գալ Audacity-ից</translation>
     </message>
     <message>
         <location filename="../../src/record/qml/Audacity/Record/TimedRecordingDialog.qml" line="563"/>
@@ -21891,25 +21895,25 @@ Please connect an input device and rescan.</source>
         <location filename="../../src/record/internal/timedrecordingformatter.cpp" line="30"/>
         <source>%1d</source>
         <extracomment>Abbreviated number of days in a duration, e.g. &quot;2d&quot;</extracomment>
-        <translation type="unfinished"/>
+        <translation>%1 օր</translation>
     </message>
     <message>
         <location filename="../../src/record/internal/timedrecordingformatter.cpp" line="34"/>
         <source>%1h</source>
         <extracomment>Abbreviated number of hours in a duration, e.g. &quot;1h&quot;</extracomment>
-        <translation type="unfinished"/>
+        <translation>%1ժ</translation>
     </message>
     <message>
         <location filename="../../src/record/internal/timedrecordingformatter.cpp" line="38"/>
         <source>%1m</source>
         <extracomment>Abbreviated number of minutes in a duration, e.g. &quot;30m&quot;</extracomment>
-        <translation type="unfinished"/>
+        <translation>%1ր</translation>
     </message>
     <message>
         <location filename="../../src/record/internal/timedrecordingformatter.cpp" line="42"/>
         <source>%1s</source>
         <extracomment>Abbreviated number of seconds in a duration, e.g. &quot;45s&quot;</extracomment>
-        <translation type="unfinished"/>
+        <translation>%1վ</translation>
     </message>
     <message>
         <location filename="../../src/record/internal/timedrecordingscenario.cpp" line="159"/>
@@ -21975,48 +21979,48 @@ Please connect an input device and rescan.</source>
     <message>
         <location filename="../../src/record/internal/timedrecordingscenario.cpp" line="353"/>
         <source>Couldn’t export the audio</source>
-        <translation type="unfinished"/>
+        <translation>Չստացվեց արտածել աուդիոն</translation>
     </message>
     <message>
         <location filename="../../src/record/internal/timedrecordingscenario.cpp" line="357"/>
         <source>Audio exported</source>
-        <translation type="unfinished"/>
+        <translation>Աուդիոն արտածված է</translation>
     </message>
     <message>
         <location filename="../../src/record/qml/Audacity/Record/timedrecordingprogressmodel.cpp" line="95"/>
         <source>Audacity will quit in %1</source>
         <extracomment>%1 is the time left until Audacity quits, e.g. &quot;59s&quot;</extracomment>
-        <translation type="unfinished"/>
+        <translation>Audacity-ն կփակվի %1-ի ընթացքում</translation>
     </message>
     <message>
         <location filename="../../src/record/qml/Audacity/Record/timedrecordingprogressmodel.cpp" line="99"/>
         <source>Recording ends in %1</source>
         <extracomment>%1 is the time left until the timed recording ends, e.g. &quot;59m 50s&quot;</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ձայնագրության ավարտին մնաց %1</translation>
     </message>
     <message>
         <location filename="../../src/record/qml/Audacity/Record/timedrecordingprogressmodel.cpp" line="102"/>
         <source>Started: %1</source>
         <extracomment>%1 is a date and a time, e.g. &quot;Sat 24 Oct 2026 at 12:23:30&quot;</extracomment>
-        <translation type="unfinished"/>
+        <translation>Սկիզբ՝ %1</translation>
     </message>
     <message>
         <location filename="../../src/record/qml/Audacity/Record/timedrecordingprogressmodel.cpp" line="106"/>
         <source>Recording starts in %1</source>
         <extracomment>%1 is the time left until the timed recording starts, e.g. &quot;5m&quot;</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ձայնագրությունը կսկսի %1 հետո</translation>
     </message>
     <message>
         <location filename="../../src/record/qml/Audacity/Record/timedrecordingprogressmodel.cpp" line="109"/>
         <source>Starts: %1</source>
         <extracomment>%1 is a date and a time, e.g. &quot;Sat 24 Oct 2026 at 12:23:30&quot;</extracomment>
-        <translation type="unfinished"/>
+        <translation>Սկիզբ՝ %1</translation>
     </message>
     <message>
         <location filename="../../src/record/qml/Audacity/Record/timedrecordingprogressmodel.cpp" line="112"/>
         <source>Ends: %1</source>
         <extracomment>%1 is a date and a time, e.g. &quot;Sat 24 Oct 2026 at 13:23:30&quot;</extracomment>
-        <translation type="unfinished"/>
+        <translation>Ավարտ՝ %1</translation>
     </message>
     <message>
         <location filename="../../src/record/qml/Audacity/Record/timedrecordingsetupmodel.cpp" line="159"/>
@@ -22042,13 +22046,13 @@ Do you want to overwrite them?</source>
     <message>
         <location filename="../../src/record/qml/Audacity/Record/timedrecordingsetupmodel.cpp" line="182"/>
         <source>Save project as</source>
-        <translation type="unfinished"/>
+        <translation>Պահպանել պրոյեկտը որպես</translation>
     </message>
     <message>
         <location filename="../../src/record/qml/Audacity/Record/timedrecordingviewformatter.cpp" line="46"/>
         <source>%1 at %2</source>
         <extracomment>A date and a time, e.g. &quot;Sat 24 Oct 2026 at 12:23:30&quot;</extracomment>
-        <translation type="unfinished"/>
+        <translation>%1՝ %2-ին</translation>
     </message>
     <message>
         <location filename="../../src/record/qml/Audacity/Record/timedrecordingviewformatter.cpp" line="58"/>
@@ -22095,13 +22099,13 @@ Do you want to overwrite them?</source>
         <location filename="../../src/record/qml/Audacity/Record/timedrecordingviewformatter.cpp" line="113"/>
         <source>today at %1</source>
         <extracomment>%1 is a time of day, e.g. &quot;16:28:20&quot;</extracomment>
-        <translation type="unfinished"/>
+        <translation>այսօր %1-ին</translation>
     </message>
     <message>
         <location filename="../../src/record/qml/Audacity/Record/timedrecordingviewformatter.cpp" line="118"/>
         <source>tomorrow at %1</source>
         <extracomment>%1 is a time of day, e.g. &quot;16:28:20&quot;</extracomment>
-        <translation type="unfinished"/>
+        <translation>վաղը %1-ին</translation>
     </message>
     <message>
         <location filename="../../src/record/qml/Audacity/Record/timedrecordingviewformatter.cpp" line="122"/>
@@ -22283,7 +22287,7 @@ Do you want to overwrite them?</source>
     <message>
         <location filename="../../muse/framework/shortcuts_v2/qml/Muse/Shortcuts/internal/ShortcutsTopPanel.qml" line="72"/>
         <source>Presets:</source>
-        <translation type="unfinished"/>
+        <translation>Նախադրվածներ՝</translation>
     </message>
     <message>
         <location filename="../../muse/framework/shortcuts_v2/qml/Muse/Shortcuts/internal/ShortcutsTopPanel.qml" line="97"/>
@@ -22343,7 +22347,7 @@ Do you want to overwrite them?</source>
     <message>
         <location filename="../../muse/framework/shortcuts_v2/qml/Muse/Shortcuts/shortcutsmodel.cpp" line="360"/>
         <source>(edited)</source>
-        <translation type="unfinished"/>
+        <translation>(խմբագրված)</translation>
     </message>
     <message>
         <location filename="../../muse/framework/shortcuts_v2/qml/Muse/Shortcuts/shortcutsmodel.cpp" line="366"/>
@@ -22354,7 +22358,7 @@ Do you want to overwrite them?</source>
         <location filename="../../src/context/internal/appshortcutsscopes.cpp" line="32"/>
         <source>Navigation</source>
         <extracomment>Group heading in Preferences &gt; Shortcuts for shortcuts that move the keyboard focus between panels and controls</extracomment>
-        <translation type="unfinished"/>
+        <translation>Նավիգացիա</translation>
     </message>
     <message>
         <location filename="../../src/context/internal/appshortcutsscopes.cpp" line="34"/>
@@ -22378,7 +22382,7 @@ Do you want to overwrite them?</source>
         <location filename="../../src/context/internal/appshortcutsscopes.cpp" line="44"/>
         <source>App</source>
         <extracomment>Group heading in Preferences &gt; Shortcuts for shortcuts that work on the home page and on the project page: new, open, preferences, updates</extracomment>
-        <translation type="unfinished"/>
+        <translation>Հավելված</translation>
     </message>
 </context>
 <context>
@@ -23057,7 +23061,7 @@ Do you want to overwrite them?</source>
     <message>
         <location filename="../../src/macromanager/qml/Audacity/MacroManager/tests/commandparamsmodel_tests.cpp" line="159"/>
         <source>Start (seconds)</source>
-        <translation type="unfinished"/>
+        <translation>Սկիզբ (վայրկյան)</translation>
     </message>
 </context>
 <context>
@@ -23231,7 +23235,7 @@ Do you want to overwrite them?</source>
     <message>
         <location filename="../../src/projectscene/view/trackspanel/trackcontextmenumodel.cpp" line="523"/>
         <source>Fit to height</source>
-        <translation type="unfinished"/>
+        <translation>Հարմարեցնել բարձրությանը</translation>
     </message>
     <message>
         <location filename="../../src/projectscene/view/trackspanel/trackcontextmenumodel.cpp" line="525"/>
@@ -23569,25 +23573,25 @@ Do you wish to continue?</source>
         <location filename="../../src/trackedit/internal/trackeditoperationcontroller.cpp" line="150"/>
         <location filename="../../src/trackedit/internal/trackeditoperationcontroller.cpp" line="151"/>
         <source>Changed fade in</source>
-        <translation type="unfinished"/>
+        <translation>Փոխված աճեցում</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/trackeditoperationcontroller.cpp" line="162"/>
         <location filename="../../src/trackedit/internal/trackeditoperationcontroller.cpp" line="163"/>
         <source>Changed fade out</source>
-        <translation type="unfinished"/>
+        <translation>Փոխված նվազեցում</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/trackeditoperationcontroller.cpp" line="174"/>
         <location filename="../../src/trackedit/internal/trackeditoperationcontroller.cpp" line="175"/>
         <source>Changed fade in type</source>
-        <translation type="unfinished"/>
+        <translation>Փոխված աճեցման տեսակ</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/trackeditoperationcontroller.cpp" line="186"/>
         <location filename="../../src/trackedit/internal/trackeditoperationcontroller.cpp" line="187"/>
         <source>Changed fade out type</source>
-        <translation type="unfinished"/>
+        <translation>Փոխված նվազեցման տեսակ</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/trackeditoperationcontroller.cpp" line="473"/>
@@ -23796,7 +23800,7 @@ Do you wish to continue?</source>
     <message>
         <location filename="../../src/trackedit/internal/trackeditoperationcontroller.cpp" line="1001"/>
         <source>Mix stereo down to mono</source>
-        <translation type="unfinished"/>
+        <translation>Ստերեոն միքսավորել մոնոյի</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/trackeditoperationcontroller.cpp" line="1010"/>
@@ -23827,7 +23831,7 @@ Do you wish to continue?</source>
     <message>
         <location filename="../../src/trackedit/internal/trackeditoperationcontroller.cpp" line="1051"/>
         <source>Mix and render</source>
-        <translation type="unfinished"/>
+        <translation>Միքս և ռենդեր</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/trackeditoperationcontroller.cpp" line="1061"/>
@@ -24022,7 +24026,7 @@ Do you wish to continue?</source>
     <message>
         <location filename="../../src/trackedit/internal/au3/au3interactionutils.cpp" line="320"/>
         <source>Resampling…</source>
-        <translation type="unfinished"/>
+        <translation>Վերաձևակերպում․․․</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/qml/Audacity/TrackEdit/SelectStepDialog.qml" line="162"/>
@@ -24043,12 +24047,12 @@ Do you wish to continue?</source>
     <message>
         <location filename="../../src/trackedit/qml/Audacity/TrackEdit/SelectStepDialog.qml" line="239"/>
         <source>From</source>
-        <translation type="unfinished"/>
+        <translation>Աղբյուր</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/qml/Audacity/TrackEdit/SelectStepDialog.qml" line="257"/>
         <source>To</source>
-        <translation type="unfinished"/>
+        <translation>Թիրախ</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/qml/Audacity/TrackEdit/SelectStepDialog.qml" line="280"/>
@@ -24063,12 +24067,12 @@ Do you wish to continue?</source>
     <message>
         <location filename="../../src/trackedit/qml/Audacity/TrackEdit/SelectStepDialog.qml" line="314"/>
         <source>Track count</source>
-        <translation type="unfinished"/>
+        <translation>Թրեքի քանակ</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/qml/Audacity/TrackEdit/SelectStepDialog.qml" line="327"/>
         <source>Mode</source>
-        <translation type="unfinished"/>
+        <translation>Ռեժիմ</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/qml/Audacity/TrackEdit/SelectStepDialog.qml" line="346"/>
@@ -24078,13 +24082,13 @@ Do you wish to continue?</source>
     <message>
         <location filename="../../src/trackedit/internal/selectstep.cpp" line="148"/>
         <source>%1 + %2 s</source>
-        <translation type="unfinished"/>
+        <translation>%1 + %2 վ</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/selectstep.cpp" line="150"/>
         <source>%1 - %2 s</source>
         <extracomment>Part of a macro step summary: a time before a time point. %1 is the time point, for example &quot;Project end&quot;. %2 is a number of seconds. &quot;s&quot; is the abbreviation for seconds</extracomment>
-        <translation type="unfinished"/>
+        <translation>%1 - %2 վ</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/selectstep.cpp" line="156"/>
@@ -24096,36 +24100,36 @@ Do you wish to continue?</source>
         <location filename="../../src/trackedit/internal/selectstep.cpp" line="159"/>
         <source>%1 to %2</source>
         <extracomment>Part of a macro step summary: a time range. %1 is the start time, %2 is the end time, for example &quot;Selection start + 1.000 s&quot;</extracomment>
-        <translation type="unfinished"/>
+        <translation>%1-ից %2</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/selectstep.cpp" line="168"/>
         <source>all tracks</source>
-        <translation type="unfinished"/>
+        <translation>բոլոր թրեքները</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/selectstep.cpp" line="172"/>
         <source>track %1</source>
         <extracomment>Part of a macro step summary: one track to select. %1 is the track number</extracomment>
-        <translation type="unfinished"/>
+        <translation>թրեք %1</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/selectstep.cpp" line="174"/>
         <source>tracks %1-%2</source>
         <extracomment>Part of a macro step summary: a range of tracks to select. %1 is the first track number, %2 is the last track number</extracomment>
-        <translation type="unfinished"/>
+        <translation>թրեքներ %1-%2</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/selectstep.cpp" line="177"/>
         <source>add %1</source>
         <extracomment>Part of a macro step summary: add tracks to the current selection. %1 is the tracks, for example &quot;track 2&quot; or &quot;tracks 2-4&quot;</extracomment>
-        <translation type="unfinished"/>
+        <translation>ավելացնել %1</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/selectstep.cpp" line="179"/>
         <source>remove %1</source>
         <extracomment>Part of a macro step summary: remove tracks from the current selection. %1 is the tracks, for example &quot;track 2&quot; or &quot;tracks 2-4&quot;</extracomment>
-        <translation type="unfinished"/>
+        <translation>հեռացնել %1</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/selectstep.cpp" line="295"/>
@@ -24136,12 +24140,12 @@ Do you wish to continue?</source>
     <message>
         <location filename="../../src/trackedit/internal/selectstep.h" line="27"/>
         <source>Project start</source>
-        <translation type="unfinished"/>
+        <translation>Պրոյեկտի սկիզբ</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/selectstep.h" line="28"/>
         <source>Project end</source>
-        <translation type="unfinished"/>
+        <translation>Պրոյեկտի ավարտ</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/selectstep.h" line="29"/>
@@ -24156,17 +24160,17 @@ Do you wish to continue?</source>
     <message>
         <location filename="../../src/trackedit/internal/selectstep.h" line="44"/>
         <source>Custom range</source>
-        <translation type="unfinished"/>
+        <translation>Անհատական միջակայք</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/selectstep.h" line="57"/>
         <source>All tracks</source>
-        <translation type="unfinished"/>
+        <translation>Բոլոր թրեքները</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/internal/selectstep.h" line="58"/>
         <source>Track range</source>
-        <translation type="unfinished"/>
+        <translation>Թրեքի միջակայք</translation>
     </message>
     <message>
         <location filename="../../src/trackedit/trackeditcommands.h" line="202"/>
@@ -24361,7 +24365,7 @@ Do you wish to continue?</source>
     <message>
         <location filename="../../src/projectscene/view/trackspanel/trackspanelcontextmenumodel.cpp" line="28"/>
         <source>Fit tracks to height</source>
-        <translation type="unfinished"/>
+        <translation>Հարմարեցնել թրեքները բարձրությանը</translation>
     </message>
 </context>
 <context>
@@ -24843,7 +24847,7 @@ Do you wish to continue?</source>
     <message>
         <location filename="../../src/uicomponents/qml/Audacity/UiComponents/components/StepIndicator.qml" line="18"/>
         <source>Step %1 of %2</source>
-        <translation type="unfinished"/>
+        <translation>Step %2-ից %1</translation>
     </message>
 </context>
 <context>
@@ -24851,7 +24855,7 @@ Do you wish to continue?</source>
     <message>
         <location filename="../../muse/framework/update/qml/Muse/Update/AppReleaseInfoDialog.qml" line="104"/>
         <source>%1 %2 is available!</source>
-        <translation type="unfinished"/>
+        <translation>%1 %2 տարբերակը հասանելի է։</translation>
     </message>
     <message>
         <location filename="../../muse/framework/update/qml/Muse/Update/AppReleaseInfoDialog.qml" line="120"/>
@@ -24878,7 +24882,7 @@ Do you wish to continue?</source>
         <location filename="../../muse/framework/update/qml/Muse/Update/internal/AppReleaseInfoBottomPanel.qml" line="90"/>
         <location filename="../../muse/framework/update/internal/appupdatescenario.cpp" line="229"/>
         <source>Restart &amp; update</source>
-        <translation type="unfinished"/>
+        <translation>Վերսկսել և թարմացնել</translation>
     </message>
     <message>
         <location filename="../../muse/framework/update/qml/Muse/Update/internal/ReleaseNotesView.qml" line="80"/>
@@ -24898,17 +24902,17 @@ Do you wish to continue?</source>
     <message>
         <location filename="../../muse/framework/update/internal/appupdatescenario.cpp" line="210"/>
         <source>Updated to %1 %2</source>
-        <translation type="unfinished"/>
+        <translation>Թարմացվել է %1-ը %2 տարբերակին</translation>
     </message>
     <message>
         <location filename="../../muse/framework/update/internal/appupdatescenario.cpp" line="222"/>
         <source>%1 %2 is now ready to install.</source>
-        <translation type="unfinished"/>
+        <translation>%1 %2 տարբերակը պատրաստ է տեղադրման</translation>
     </message>
     <message>
         <location filename="../../muse/framework/update/internal/appupdatescenario.cpp" line="225"/>
         <source>New update available</source>
-        <translation type="unfinished"/>
+        <translation>Նոր տարբերակը հասանելի է</translation>
     </message>
     <message>
         <location filename="../../muse/framework/update/internal/appupdatescenario.cpp" line="228"/>
@@ -24941,7 +24945,7 @@ Do you wish to continue?</source>
     <message>
         <location filename="../../muse/framework/update/internal/appupdatescenario.cpp" line="316"/>
         <source>Restart to finish updating</source>
-        <translation type="unfinished"/>
+        <translation>Վերսկսել՝ թարմացմանը ավարտելու համար</translation>
     </message>
     <message>
         <location filename="../../muse/framework/update/internal/appupdatescenario.cpp" line="317"/>
@@ -24972,12 +24976,12 @@ Do you wish to continue?</source>
     <message>
         <location filename="../../muse/framework/update/qml/Muse/Update/internal/AutoUpdateSetting.qml" line="60"/>
         <source>You can change this anytime in &lt;b&gt;Preferences &gt; General&lt;/b&gt;.</source>
-        <translation type="unfinished"/>
+        <translation>Դուք կարող եք փոխել այս կարգավորումը բաժնում ցանկացած պահի &lt;b&gt;Կարգավորումներ &gt; Հիմնական&lt;/b&gt; բաժնում</translation>
     </message>
     <message>
         <location filename="../../muse/framework/update/internal/appupdateservice.cpp" line="401"/>
         <source>Preparing %1 %2</source>
-        <translation type="unfinished"/>
+        <translation>Նախապատրաստվում է %1 %2</translation>
     </message>
     <message>
         <location filename="../../muse/framework/update/internal/appupdateservice.cpp" line="505"/>
